@@ -16,11 +16,11 @@ export const metadata: Metadata = {
     title: "Medical ID Cannabis in Illinois | CanaDoctors",
     description:
       "Get your Medical ID Cannabis in Illinois with CanaDoctors. Expert guidance, fast approvals, and compassionate care.",
-    url: "https://canadoctors.com/illinois",
+    url: "https://www.canadoctors.com/illinois",
     siteName: "CanaDoctors",
     images: [
       {
-        url: "https://canadoctors.com/og-image-illinois.jpg",
+        url: "https://www.canadoctors.com/og-image-illinois.jpg",
         width: 1200,
         height: 630,
       },

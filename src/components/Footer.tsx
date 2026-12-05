@@ -13,7 +13,7 @@ export const Footer = () => {
               <Image width={160} height={64} src={footerLogo} alt="CanaDoctors" className="mb-6" />
             </Link>
             <p className="text-white/30 font-light leading-relaxed max-w-sm">
-              Plataforma líder en cannabis medicinal. Conectando médicos y pacientes para un bienestar natural.
+              Licencias de cannabis medicinal en Puerto Rico, en línea. Conectamos pacientes con médicos autorizados por el Departamento de Salud.
             </p>
             <div className="flex items-center gap-3 mt-8">
               <Link

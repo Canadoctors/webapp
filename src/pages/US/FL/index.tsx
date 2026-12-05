@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     title: "Medical ID Cannabis in Florida | CanaDoctors",
     description:
       "Get your Medical ID Cannabis in Florida with CanaDoctors. Expert guidance, fast approvals, and compassionate care.",
-    url: "https://canadoctors.com/florida",
+    url: "https://www.canadoctors.com/florida",
     siteName: "CanaDoctors",
     images: [
       {
-        url: "https://canadoctors.com/og-image-florida.jpg",
+        url: "https://www.canadoctors.com/og-image-florida.jpg",
         width: 1200,
         height: 630,
       },

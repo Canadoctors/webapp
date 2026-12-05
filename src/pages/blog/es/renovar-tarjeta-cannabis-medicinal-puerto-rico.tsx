@@ -23,14 +23,14 @@ export default function RenovarTarjetaPage() {
         <meta name="keywords" content="renovar tarjeta cannabis medicinal, renovación licencia cannabis PR, tarjeta cannabis vencida, renovar cannabis medicinal 2026 puerto rico" />
         <meta name="author" content="CanaDoctors" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://canadoctors.com/blog/es/renovar-tarjeta-cannabis-medicinal-puerto-rico" />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/blog/es/renovar-tarjeta-cannabis-medicinal-puerto-rico" />
         <meta property="og:title" content={articleTitle} />
         <meta property="og:description" content={articleDescription} />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="es_PR" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta property="article:published_time" content="2026-04-08T00:00:00Z" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", inLanguage: "es" }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://www.canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", inLanguage: "es" }) }} />
       </Head>
       <SiteHeader />
       <div className="container mx-auto px-4 py-8 lg:px-8">
@@ -103,7 +103,7 @@ export default function RenovarTarjetaPage() {
                       <li><strong>Proceso ágil:</strong> Te conectamos rápidamente con médicos certificados</li>
                       <li><strong>Médicos autorizados:</strong> Todos nuestros médicos cumplen con los requisitos del Reglamento 9038</li>
                       <li><strong>Acompañamiento:</strong> Te guiamos en todo el proceso de renovación</li>
-                      <li><strong>Experiencia:</strong> Más de 25,000 pacientes atendidos con 99.9% de tasa de aprobación</li>
+                      <li><strong>Experiencia:</strong> Más de 26,000 pacientes con licencia tramitada con nosotros</li>
                     </ul>
                   </div>
                 </div>

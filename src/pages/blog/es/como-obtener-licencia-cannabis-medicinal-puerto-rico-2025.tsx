@@ -32,7 +32,7 @@ export default function LicenciaCannabisPage() {
         />
         <meta name="author" content="CanaDoctors" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href={currentUrl} />
+        <link key="canonical" rel="canonical" href={currentUrl} />
 
         {/* Open Graph */}
         <meta property="og:title" content={articleTitle} />
@@ -312,7 +312,7 @@ export default function LicenciaCannabisPage() {
                     </div>
                     <div className="flex items-center gap-2 md:col-span-2">
                       <span className="text-green-600">✅</span>
-                      <span>Aprobación rápida, en el mismo día en la mayoría de los casos</span>
+                      <span>Seguimiento de tu trámite en línea hasta que el Departamento de Salud apruebe tu licencia</span>
                     </div>
                   </div>
                 </div>

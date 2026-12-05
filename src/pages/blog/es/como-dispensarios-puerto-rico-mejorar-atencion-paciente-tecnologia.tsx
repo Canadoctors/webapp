@@ -34,14 +34,14 @@ export default function DispensariosTecnologiaAtencionPaciente() {
     author: {
       "@type": "Organization",
       name: "CanaDoctors",
-      url: "https://canadoctors.com",
+      url: "https://www.canadoctors.com",
     },
     publisher: {
       "@type": "Organization",
       name: "CanaDoctors",
       logo: {
         "@type": "ImageObject",
-        url: "https://canadoctors.com/logo.png",
+        url: "https://www.canadoctors.com/logo.png",
       },
     },
     datePublished: "2025-01-07",
@@ -92,7 +92,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
         <meta name="description" content={description} />
         <meta name="keywords" content={keywords} />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href={currentUrl} />
+        <link key="canonical" rel="canonical" href={currentUrl} />
 
         {/* Open Graph */}
         <meta property="og:type" content="article" />

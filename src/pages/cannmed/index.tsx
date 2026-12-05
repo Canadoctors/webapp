@@ -58,7 +58,7 @@ export default function CannMedPage() {
 
       // Espera 3 segundos antes de redirigir
       setTimeout(() => {
-        router.push("https://canadoctors.com")
+        router.push("https://www.canadoctors.com")
       }, 3000)
     } catch (error) {
       toast.error("Error en el registro. Hubo un problema al enviar tu solicitud. Por favor intenta nuevamente.")
@@ -366,7 +366,7 @@ export default function CannMedPage() {
                 <h3 className="font-bold text-lg mb-4">Enlaces</h3>
                 <ul className="space-y-2 text-gray-400">
                   <li>
-                    <a href="https://canadoctors.com" className="hover:text-white">
+                    <a href="https://www.canadoctors.com" className="hover:text-white">
                       CanaDoctors
                     </a>
                   </li>

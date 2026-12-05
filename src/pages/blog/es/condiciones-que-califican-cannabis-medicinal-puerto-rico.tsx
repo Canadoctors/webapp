@@ -25,11 +25,11 @@ export default function CondicionesCalificanPage() {
         <meta name="keywords" content="condiciones cannabis medicinal puerto rico, enfermedades cannabis medicinal, dolor crónico cannabis PR, ansiedad cannabis medicinal, lista condiciones cannabis PR, Ley 42-2017" />
         <meta name="author" content="CanaDoctors" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" />
         <meta property="og:title" content={articleTitle} />
         <meta property="og:description" content={articleDescription} />
         <meta property="og:type" content="article" />
-        <meta property="og:url" content="https://canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" />
+        <meta property="og:url" content="https://www.canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" />
         <meta property="og:image" content="/images/blog/condiciones-cannabis-medicinal-pr.png" />
         <meta property="og:locale" content="es_PR" />
         <meta name="twitter:card" content="summary_large_image" />
@@ -46,9 +46,9 @@ export default function CondicionesCalificanPage() {
           headline: articleTitle, description: articleDescription,
           image: "/images/blog/condiciones-cannabis-medicinal-pr.png",
           author: { "@type": "Organization", name: "CanaDoctors" },
-          publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://canadoctors.com/images/logosCD/logopositivo.svg" } },
+          publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://www.canadoctors.com/images/logosCD/logopositivo.svg" } },
           datePublished: "2026-04-08", dateModified: "2026-04-08",
-          mainEntityOfPage: { "@type": "WebPage", "@id": "https://canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" },
+          mainEntityOfPage: { "@type": "WebPage", "@id": "https://www.canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico" },
           inLanguage: "es", articleSection: "Guías",
           keywords: "condiciones cannabis medicinal, puerto rico, Ley 42-2017"
         }) }} />

@@ -12,16 +12,18 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-xl border-b border-brand-primary/5">
       <div className="container mx-auto flex items-center justify-between px-6 lg:px-12 h-20">
-        <Link href="https://canadoctors.com/" className="flex items-center">
+        <Link href="/" className="flex items-center">
           <Image src="/images/logosCD/logopositivo.svg" alt="CanaDoctors" width={140} height={56} />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-10">
           {[
-            { label: "Beneficios", href: "https://canadoctors.com/#beneficios" },
-            { label: "Proceso", href: "https://canadoctors.com/#proceso" },
-            { label: "Servicios", href: "https://canadoctors.com/#servicios" },
-            { label: "FAQ", href: "https://canadoctors.com/#faq" },
+            { label: "Proceso", href: "/#proceso" },
+            { label: "Renovar", href: "/renovar-licencia-cannabis-puerto-rico" },
+            { label: "Precios", href: "/precio-licencia-cannabis-medicinal-puerto-rico" },
+            { label: "Tourists", href: "/en/puerto-rico-medical-cannabis-card-tourists" },
+            { label: "Blog", href: "/blog/es" },
+            { label: "FAQ", href: "/#faq" },
           ].map((item) => (
             <Link
               key={item.href}
@@ -76,7 +78,7 @@ export function SiteHeader() {
               {["Beneficios", "Proceso", "Servicios", "FAQ", "Contacto"].map((item) => (
                 <Link
                   key={item}
-                  href={`https://canadoctors.com/#${item.toLowerCase()}`}
+                  href={`https://www.canadoctors.com/#${item.toLowerCase()}`}
                   className="text-4xl font-light text-white/80 hover:text-white transition-all duration-300 hover:translate-x-4"
                   onClick={() => setIsMenuOpen(false)}
                 >

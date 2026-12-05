@@ -5,4 +5,4 @@ Disallow: /landingSent/
 Disallow: /doctorForm/
 Disallow: /dispensarios/
 
-Sitemap: https://canadoctors.com/sitemap.xml
+Sitemap: https://www.canadoctors.com/sitemap.xml

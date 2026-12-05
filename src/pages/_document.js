@@ -28,7 +28,6 @@ class MyDocument extends Document {
             }}
           />
           <link rel="icon" href="/favicon.ico" />
-          <link rel="canonical" href="https://canadoctors.com" />
           {/* Preconnect for performance */}
           <link rel="preconnect" href="https://fonts.googleapis.com" />
           <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />

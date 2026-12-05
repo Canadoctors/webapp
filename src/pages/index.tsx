@@ -13,11 +13,12 @@ const organizationSchema = {
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
   "name": "CanaDoctors",
-  "description": "Plataforma líder en cannabis medicinal en Puerto Rico. Conectamos pacientes con médicos certificados para obtener la tarjeta de cannabis medicinal de forma rápida, segura y conforme a la regulación del Departamento de Salud de Puerto Rico.",
-  "url": "https://canadoctors.com",
-  "logo": "https://canadoctors.com/images/logosCD/logopositivo.svg",
-  "image": "https://canadoctors.com/thumb.jpg",
-  "telephone": "+1-787-000-0000",
+  "description": "Licencias de cannabis medicinal en Puerto Rico en línea. Conectamos pacientes con médicos autorizados por el Departamento de Salud de Puerto Rico y gestionamos el trámite de la licencia nueva o la renovación.",
+  "url": "https://www.canadoctors.com",
+  "logo": "https://www.canadoctors.com/images/logosCD/logopositivo.svg",
+  "image": "https://www.canadoctors.com/thumb.jpg",
+  "telephone": "+1-787-606-2892",
+  "email": "info@canadoctors.com",
   "address": {
     "@type": "PostalAddress",
     "addressCountry": "PR",
@@ -41,15 +42,15 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "CanaDoctors",
-  "url": "https://canadoctors.com",
-  "description": "Plataforma líder en cannabis medicinal en Puerto Rico",
+  "url": "https://www.canadoctors.com",
+  "description": "Licencias de cannabis medicinal en Puerto Rico en línea",
   "inLanguage": "es",
   "publisher": {
     "@type": "Organization",
     "name": "CanaDoctors",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://canadoctors.com/images/logosCD/logopositivo.svg"
+      "url": "https://www.canadoctors.com/images/logosCD/logopositivo.svg"
     }
   }
 }
@@ -63,39 +64,55 @@ const faqSchema = {
       "name": "¿Quién califica para el cannabis medicinal en Puerto Rico?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pacientes con condiciones cualificantes como: Alzheimer, Anorexia, Artritis, Cáncer, Desórdenes de Ansiedad, Esclerosis Múltiple, Epilepsia, Fibromialgia, Hepatitis C, Infección del VIH, Migraña, Parkinson, entre otras. La lista completa está disponible en el sitio web del Departamento de Salud de Puerto Rico."
+        "text": "Pacientes con alguna de las condiciones que reconoce el Departamento de Salud de Puerto Rico, como Alzheimer, anorexia, artritis, cáncer, desórdenes de ansiedad, esclerosis múltiple, epilepsia, fibromialgia, hepatitis C, VIH, migraña o Parkinson, entre otras. El médico autorizado evalúa tu caso y decide si la recomendación es apropiada."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cuánto tiempo toma el proceso de solicitud?",
+      "name": "¿La consulta con el médico es en línea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El proceso generalmente toma de 2 a 3 semanas desde la consulta hasta recibir tu tarjeta de cannabis medicinal."
+        "text": "Sí. La evaluación se hace por videollamada, con audio y video, con un médico autorizado por el Departamento de Salud de Puerto Rico. No hacemos evaluaciones solo por teléfono."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Se requieren consultas presenciales?",
+      "name": "¿Cuánto cuesta la licencia de cannabis medicinal?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sí, Puerto Rico requiere consultas presenciales para las certificaciones de cannabis medicinal, conforme a la regulación del Departamento de Salud."
+        "text": "La licencia nueva o la renovación cuesta $49 y la licencia de acompañante $60. Incluye la consulta médica, la tarifa del Departamento de Salud y la gestión del trámite. Algunos dispensarios aliados ofrecen códigos de descuento."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cuánto cuesta obtener una tarjeta de cannabis medicinal en Puerto Rico?",
+      "name": "¿Cuánto tiempo toma el proceso?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "El costo incluye la tarifa de solicitud estatal y la tarifa de consulta médica. Contáctanos para obtener información actualizada sobre los precios."
+        "text": "Después de tu consulta, gestionamos el trámite ante el Departamento de Salud, que es quien aprueba la licencia. El tiempo de aprobación depende del Departamento. Puedes consultar el estado de tu trámite en línea en cualquier momento y te avisamos por email cuando hay novedades."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Cuánto tiempo es válida la tarjeta de cannabis medicinal en Puerto Rico?",
+      "name": "¿Puedo renovar mi licencia con CanaDoctors?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Las tarjetas de cannabis medicinal en Puerto Rico son típicamente válidas por un año, pero pueden variar según la recomendación del médico tratante."
+        "text": "Sí. Puedes renovar en línea aunque tu licencia anterior la hayas hecho con otro médico. Te recomendamos iniciar la renovación antes de la fecha de vencimiento para no quedarte sin licencia vigente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto tiempo es válida la licencia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La licencia de paciente se emite por el término que establece el Departamento de Salud, generalmente un año. Te enviamos recordatorios antes del vencimiento."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Soy turista, ¿puedo obtener una licencia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Los visitantes con licencia de cannabis medicinal vigente de su estado pueden solicitar una licencia temporera de Puerto Rico de 30, 60 o 90 días."
       }
     }
   ]
@@ -109,7 +126,7 @@ const breadcrumbSchema = {
       "@type": "ListItem",
       "position": 1,
       "name": "Inicio",
-      "item": "https://canadoctors.com"
+      "item": "https://www.canadoctors.com"
     }
   ]
 }
@@ -209,19 +226,19 @@ export default function PuertoRicoLandingPage() {
   return (
     <>
       <Head>
-        <title>Cannabis Medicinal en Puerto Rico | CanaDoctors - Médicos Certificados</title>
+        <title>Licencia de Cannabis Medicinal en Puerto Rico en Línea | CanaDoctors</title>
         <meta
           name="description"
-          content="Obtén tu tarjeta de cannabis medicinal en Puerto Rico con CanaDoctors. Médicos certificados, aprobaciones rápidas y atención conforme a la regulación del Departamento de Salud de PR."
+          content="Saca o renueva tu licencia de cannabis medicinal en Puerto Rico en línea: consulta por videollamada con médicos autorizados por el Departamento de Salud y gestión del trámite. Desde $49."
         />
         <meta
           name="keywords"
           content="cannabis medicinal puerto rico, tarjeta cannabis medicinal, médicos certificados cannabis, licencia cannabis PR, CanaDoctors, marijuana medicinal puerto rico"
         />
-        <link rel="canonical" href="https://canadoctors.com/" />
+        <link rel="canonical" href="https://www.canadoctors.com/" key="canonical" />
         <meta property="og:title" content="Cannabis Medicinal en Puerto Rico | CanaDoctors" />
-        <meta property="og:description" content="Obtén tu tarjeta de cannabis medicinal en Puerto Rico con médicos certificados. Aprobaciones rápidas y atención profesional." />
-        <meta property="og:url" content="https://canadoctors.com/" />
+        <meta property="og:description" content="Saca o renueva tu licencia de cannabis medicinal en Puerto Rico en línea, con médicos autorizados por el Departamento de Salud. Desde $49." />
+        <meta property="og:url" content="https://www.canadoctors.com/" />
         <meta property="og:locale" content="es_PR" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
@@ -245,9 +262,10 @@ export default function PuertoRicoLandingPage() {
 
           <nav className="hidden lg:flex items-center gap-10">
             {[
-              { label: "Beneficios", href: "#beneficios" },
               { label: "Proceso", href: "#proceso" },
-              { label: "Servicios", href: "#servicios" },
+              { label: "Renovar", href: "/renovar-licencia-cannabis-puerto-rico" },
+              { label: "Precios", href: "/precio-licencia-cannabis-medicinal-puerto-rico" },
+              { label: "Tourists", href: "/en/puerto-rico-medical-cannabis-card-tourists" },
               { label: "Blog", href: "/blog/es" },
               { label: "FAQ", href: "#faq" },
             ].map((item) => (
@@ -357,7 +375,7 @@ export default function PuertoRicoLandingPage() {
                   }}
                 >
                   <div className="w-2 h-2 rounded-full bg-brand-secondary animate-pulse-soft" />
-                  <span className="text-xs sm:text-sm font-medium text-brand-primary">Médicos Certificados en Cannabis Medicinal</span>
+                  <span className="text-xs sm:text-sm font-medium text-brand-primary">Médicos autorizados por el Departamento de Salud de PR</span>
                 </div>
 
                 <h1
@@ -368,8 +386,8 @@ export default function PuertoRicoLandingPage() {
                     transition: "all 1s cubic-bezier(0.16, 1, 0.3, 1) 0.4s",
                   }}
                 >
-                  Tu Bienestar, Nuestra{" "}
-                  <span className="font-display italic text-brand-primary">Prioridad</span>
+                  Licencia de cannabis medicinal en Puerto Rico,{" "}
+                  <span className="font-display italic text-brand-primary">en línea</span>
                 </h1>
 
                 <p
@@ -380,7 +398,7 @@ export default function PuertoRicoLandingPage() {
                     transition: "all 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.6s",
                   }}
                 >
-                  Obtén tu Tarjeta de Cannabis Medicinal en Puerto Rico con orientación experta, aprobaciones rápidas y atención compasiva.
+                  Consulta por videollamada con médicos autorizados por el Departamento de Salud y nosotros gestionamos tu trámite. Licencia nueva o renovación por $49, tarifa del Departamento de Salud incluida.
                 </p>
 
                 <div
@@ -420,9 +438,9 @@ export default function PuertoRicoLandingPage() {
                   }}
                 >
                   {[
-                    { number: "25K+", label: "Pacientes" },
-                    { number: "99.9%", label: "Aprobación" },
-                    { number: "24h", label: "Respuesta" },
+                    { number: "26K+", label: "Pacientes" },
+                    { number: "34K+", label: "Licencias tramitadas" },
+                    { number: "100%", label: "En línea" },
                   ].map((stat) => (
                     <div key={stat.label} className="flex flex-col items-center">
                       <span className="text-xl sm:text-2xl md:text-3xl font-bold text-brand-primary">{stat.number}</span>
@@ -482,7 +500,7 @@ export default function PuertoRicoLandingPage() {
           <div className="animate-marquee marquee-track">
             {[...Array(2)].map((_, setIdx) => (
               <div key={setIdx} className="flex items-center shrink-0">
-                {["Cannabis Medicinal", "Puerto Rico", "Médicos Certificados", "Aprobación Rápida", "Atención Profesional", "Bienestar Natural"].map((text, i) => (
+                {["Cannabis Medicinal", "Puerto Rico", "Médicos Autorizados", "Consulta por Videollamada", "Renovación en Línea", "Atención Profesional"].map((text, i) => (
                   <span key={i} className="flex items-center shrink-0 mx-8">
                     <span className="w-2 h-2 rounded-full bg-brand-secondary mr-8" />
                     <span className="text-sm font-medium text-brand-neutral/40 uppercase tracking-[0.2em] whitespace-nowrap">{text}</span>
@@ -625,7 +643,7 @@ export default function PuertoRicoLandingPage() {
                 },
                 {
                   title: "Seguimiento Médico",
-                  description: "Apoyo continuo y consultas de seguimiento para garantizar resultados óptimos del tratamiento.",
+                  description: "Te acompañamos durante el trámite y te recordamos cuándo renovar tu licencia.",
                   icon: <Heart className="w-8 h-8" />,
                 },
                 {
@@ -643,69 +661,6 @@ export default function PuertoRicoLandingPage() {
                       </div>
                       <h3 className="text-2xl font-semibold text-brand-neutral mb-4">{service.title}</h3>
                       <p className="text-brand-neutral/50 leading-relaxed font-light text-lg">{service.description}</p>
-                    </div>
-                  </div>
-                </RevealSection>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* ═══════════ TESTIMONIOS ═══════════ */}
-        <section id="testimonios" className="py-16 md:py-24 lg:py-36 bg-[#f5f7f5]">
-          <div className="container mx-auto px-5 sm:px-6 lg:px-12 max-w-7xl">
-            <RevealSection>
-              <div className="text-center mb-12 md:mb-20">
-                <span className="text-sm font-medium text-brand-secondary uppercase tracking-[0.2em]">Testimonios</span>
-                <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-brand-neutral mt-3 md:mt-4 leading-tight">
-                  Historias de <span className="font-display italic text-brand-primary">éxito</span>
-                </h2>
-              </div>
-            </RevealSection>
-
-            <div className="grid gap-4 sm:gap-6 grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
-              {[
-                {
-                  name: "María G.",
-                  condition: "Paciente de dolor crónico",
-                  quote: "CanaDoctors hizo que obtener mi tarjeta de cannabis medicinal fuera muy fácil. Sus médicos son conocedores y compasivos.",
-                  image: "/images/reviews/sarha.png",
-                },
-                {
-                  name: "Roberto S.",
-                  condition: "Paciente de ansiedad",
-                  quote: "Al principio estaba dudoso, pero el equipo de CanaDoctors me guió en cada paso. Ahora tengo el alivio que necesitaba.",
-                  image: "/images/reviews/michael.png",
-                },
-                {
-                  name: "Carmen L.",
-                  condition: "Paciente de fibromialgia",
-                  quote: "La consulta presencial fue minuciosa y profesional. ¡Altamente recomendado para cualquiera que lo necesite!",
-                  image: "/images/reviews/emily.png",
-                },
-              ].map((testimonial, index) => (
-                <RevealSection key={index} delay={index * 150}>
-                  <div className="bg-white rounded-2xl p-6 sm:p-8 hover-lift border border-brand-primary/5 h-full flex flex-col">
-                    <div className="flex text-brand-secondary mb-6">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="w-4 h-4 fill-current" />
-                      ))}
-                    </div>
-                    <p className="text-brand-neutral/70 leading-relaxed font-light text-lg flex-1 mb-8">
-                      &ldquo;{testimonial.quote}&rdquo;
-                    </p>
-                    <div className="flex items-center gap-4 pt-6 border-t border-brand-primary/5">
-                      <Image
-                        src={testimonial.image || "/placeholder.svg"}
-                        alt={testimonial.name}
-                        width={48}
-                        height={48}
-                        className="rounded-full object-cover"
-                      />
-                      <div>
-                        <p className="font-semibold text-brand-neutral">{testimonial.name}</p>
-                        <p className="text-sm text-brand-neutral/40">{testimonial.condition}</p>
-                      </div>
                     </div>
                   </div>
                 </RevealSection>
@@ -795,24 +750,31 @@ export default function PuertoRicoLandingPage() {
                   {[
                     {
                       question: "¿Quién califica para el cannabis medicinal en Puerto Rico?",
-                      answer:
-                        "Pacientes con condiciones cualificantes como: Alzheimer, Anorexia, Artritis, Cáncer, Desórdenes de Ansiedad, Esclerosis Múltiple, Epilepsia, Fibromialgia, Hepatitis C, Infección del VIH, Migraña, Parkinson, entre otras.",
+                      answer: "Pacientes con alguna de las condiciones que reconoce el Departamento de Salud de Puerto Rico, como Alzheimer, anorexia, artritis, cáncer, desórdenes de ansiedad, esclerosis múltiple, epilepsia, fibromialgia, hepatitis C, VIH, migraña o Parkinson, entre otras. El médico autorizado evalúa tu caso y decide si la recomendación es apropiada.",
                     },
                     {
-                      question: "¿Cuánto tiempo toma el proceso de solicitud?",
-                      answer: "El proceso generalmente toma de 2 a 3 semanas desde la consulta hasta recibir tu tarjeta de cannabis medicinal.",
+                      question: "¿La consulta con el médico es en línea?",
+                      answer: "Sí. La evaluación se hace por videollamada, con audio y video, con un médico autorizado por el Departamento de Salud de Puerto Rico. No hacemos evaluaciones solo por teléfono.",
                     },
                     {
-                      question: "¿Se requieren consultas presenciales?",
-                      answer: "Sí, Puerto Rico requiere consultas presenciales para las certificaciones de cannabis medicinal.",
+                      question: "¿Cuánto cuesta la licencia de cannabis medicinal?",
+                      answer: "La licencia nueva o la renovación cuesta $49 y la licencia de acompañante $60. Incluye la consulta médica y la gestión del trámite ante el Departamento de Salud. Algunos dispensarios aliados ofrecen códigos de descuento.",
                     },
                     {
-                      question: "¿Cuánto cuesta obtener una tarjeta de cannabis medicinal?",
-                      answer: "El costo incluye la tarifa de solicitud estatal y la tarifa de consulta médica. Contáctanos para información actualizada sobre precios.",
+                      question: "¿Cuánto tiempo toma el proceso?",
+                      answer: "Después de tu consulta, gestionamos el trámite ante el Departamento de Salud, que es quien aprueba la licencia. El tiempo de aprobación depende del Departamento. Puedes consultar el estado de tu trámite en línea en cualquier momento y te avisamos por email cuando hay novedades.",
                     },
                     {
-                      question: "¿Cuánto tiempo es válida la tarjeta?",
-                      answer: "Las tarjetas de cannabis medicinal en Puerto Rico son típicamente válidas por un año, pero pueden variar según la recomendación del médico.",
+                      question: "¿Puedo renovar mi licencia con CanaDoctors?",
+                      answer: "Sí. Puedes renovar en línea aunque tu licencia anterior la hayas hecho con otro médico. Te recomendamos iniciar la renovación antes de la fecha de vencimiento para no quedarte sin licencia vigente.",
+                    },
+                    {
+                      question: "¿Cuánto tiempo es válida la licencia?",
+                      answer: "La licencia de paciente se emite por el término que establece el Departamento de Salud, generalmente un año. Te enviamos recordatorios antes del vencimiento.",
+                    },
+                    {
+                      question: "Soy turista, ¿puedo obtener una licencia?",
+                      answer: "Sí. Los visitantes con licencia de cannabis medicinal vigente de su estado pueden solicitar una licencia temporera de Puerto Rico de 30, 60 o 90 días.",
                     },
                   ].map((faq, index) => (
                     <AccordionItem
@@ -878,7 +840,7 @@ export default function PuertoRicoLandingPage() {
             <div className="col-span-2 lg:col-span-2">
               <Image src="../images/logosCD/logocanadoctorwhite.svg" alt="CanaDoctors" width={140} height={56} className="brightness-0 invert mb-4 md:mb-6" />
               <p className="text-white/30 font-light leading-relaxed max-w-sm">
-                Plataforma líder en cannabis medicinal. Conectando médicos y pacientes para un bienestar natural.
+                Licencias de cannabis medicinal en Puerto Rico, en línea. Conectamos pacientes con médicos autorizados por el Departamento de Salud.
               </p>
             </div>
 
@@ -887,6 +849,9 @@ export default function PuertoRicoLandingPage() {
               <ul className="space-y-3">
                 {[
                   { label: "Inicio", href: "/" },
+                  { label: "Renovar licencia", href: "/renovar-licencia-cannabis-puerto-rico" },
+                  { label: "Precios", href: "/precio-licencia-cannabis-medicinal-puerto-rico" },
+                  { label: "Medical card for tourists", href: "/en/puerto-rico-medical-cannabis-card-tourists" },
                   { label: "Blog", href: "/blog/es" },
                   { label: "Contacto", href: "#contacto" },
                   { label: "Regístrate", href: "https://form.canadoctors.com/" },

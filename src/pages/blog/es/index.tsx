@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     title: "Blog de Cannabis Medicinal | CanaDoctors Puerto Rico",
     description:
       "Artículos informativos sobre cannabis medicinal en Puerto Rico. Guías, consejos y noticias actualizadas.",
-    url: "https://canadoctors.com/blog/es",
+    url: "https://www.canadoctors.com/blog/es",
     siteName: "CanaDoctors",
     images: [
       {
-        url: "https://canadoctors.com/og-blog-cannabis-medicinal.jpg",
+        url: "https://www.canadoctors.com/og-blog-cannabis-medicinal.jpg",
         width: 1200,
         height: 630,
       },

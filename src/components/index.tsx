@@ -290,7 +290,7 @@ export default function HomePage() {
                 <h3 className="font-bold text-lg mb-4">Enlaces</h3>
                 <ul className="space-y-2 text-gray-400">
                   <li>
-                    <a href="https://canadoctors.com" className="hover:text-white">
+                    <a href="https://www.canadoctors.com" className="hover:text-white">
                       CanaDoctors
                     </a>
                   </li>

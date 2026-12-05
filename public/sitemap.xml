@@ -3,35 +3,35 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <!-- Homepage -->
   <url>
-    <loc>https://canadoctors.com/</loc>
-    <lastmod>2026-04-08</lastmod>
+    <loc>https://www.canadoctors.com/</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://canadoctors.com/" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://canadoctors.com/US/FL/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.canadoctors.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.canadoctors.com/US/FL/" />
   </url>
 
   <!-- US Florida -->
   <url>
-    <loc>https://canadoctors.com/US/FL/</loc>
+    <loc>https://www.canadoctors.com/US/FL/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://canadoctors.com/US/FL/" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.canadoctors.com/US/FL/" />
   </url>
 
   <!-- US Illinois -->
   <url>
-    <loc>https://canadoctors.com/US/IL/</loc>
+    <loc>https://www.canadoctors.com/US/IL/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="en-US" href="https://canadoctors.com/US/IL/" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://www.canadoctors.com/US/IL/" />
   </url>
 
   <!-- Panama -->
   <url>
-    <loc>https://canadoctors.com/PTY/</loc>
+    <loc>https://www.canadoctors.com/PTY/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -39,7 +39,7 @@
 
   <!-- Blog Index -->
   <url>
-    <loc>https://canadoctors.com/blog/es/</loc>
+    <loc>https://www.canadoctors.com/blog/es/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -47,69 +47,69 @@
 
   <!-- Blog Articles -->
   <url>
-    <loc>https://canadoctors.com/blog/es/como-obtener-licencia-cannabis-medicinal-puerto-rico-2025</loc>
+    <loc>https://www.canadoctors.com/blog/es/como-obtener-licencia-cannabis-medicinal-puerto-rico-2025</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.canadoctors.com/blog/es/diferencias-geneticas-sativa-indica-hibrida-cannabis-medicinal</loc>
     <lastmod>2025-01-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/diferencias-geneticas-sativa-indica-hibrida-cannabis-medicinal</loc>
-    <lastmod>2025-01-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://canadoctors.com/blog/es/como-dispensarios-puerto-rico-mejorar-atencion-paciente-tecnologia</loc>
+    <loc>https://www.canadoctors.com/blog/es/como-dispensarios-puerto-rico-mejorar-atencion-paciente-tecnologia</loc>
     <lastmod>2025-01-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico</loc>
+    <loc>https://www.canadoctors.com/blog/es/condiciones-que-califican-cannabis-medicinal-puerto-rico</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/beneficios-cannabis-medicinal-dolor-cronico</loc>
+    <loc>https://www.canadoctors.com/blog/es/beneficios-cannabis-medicinal-dolor-cronico</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/cannabis-medicinal-ansiedad-depresion-puerto-rico</loc>
+    <loc>https://www.canadoctors.com/blog/es/cannabis-medicinal-ansiedad-depresion-puerto-rico</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/renovar-tarjeta-cannabis-medicinal-puerto-rico</loc>
-    <lastmod>2026-04-08</lastmod>
+    <loc>https://www.canadoctors.com/blog/es/renovar-tarjeta-cannabis-medicinal-puerto-rico</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/cannabis-medicinal-vs-recreativo-diferencias</loc>
+    <loc>https://www.canadoctors.com/blog/es/cannabis-medicinal-vs-recreativo-diferencias</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://canadoctors.com/blog/es/cannabis-medicinal-puerto-rico-programa-encrucijada-2026</loc>
+    <loc>https://www.canadoctors.com/blog/es/cannabis-medicinal-puerto-rico-programa-encrucijada-2026</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/mejores-dispensarios-cannabis-medicinal-puerto-rico</loc>
+    <loc>https://www.canadoctors.com/blog/es/mejores-dispensarios-cannabis-medicinal-puerto-rico</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://canadoctors.com/blog/es/cannabis-medicinal-tercera-edad-adultos-mayores</loc>
+    <loc>https://www.canadoctors.com/blog/es/cannabis-medicinal-tercera-edad-adultos-mayores</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -117,15 +117,15 @@
 
   <!-- FAQ -->
   <url>
-    <loc>https://canadoctors.com/faq/pr</loc>
-    <lastmod>2026-04-08</lastmod>
+    <loc>https://www.canadoctors.com/faq/pr</loc>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <!-- CannMed -->
   <url>
-    <loc>https://canadoctors.com/cannmed/</loc>
+    <loc>https://www.canadoctors.com/cannmed/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -133,9 +133,31 @@
 
   <!-- Terms -->
   <url>
-    <loc>https://canadoctors.com/terms/</loc>
+    <loc>https://www.canadoctors.com/terms/</loc>
     <lastmod>2026-04-08</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+
+  <!-- Guías (Dic 2026) -->
+  <url>
+    <loc>https://www.canadoctors.com/renovar-licencia-cannabis-puerto-rico</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.canadoctors.com/precio-licencia-cannabis-medicinal-puerto-rico</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.canadoctors.com/en/puerto-rico-medical-cannabis-card-tourists</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.canadoctors.com/en/puerto-rico-medical-cannabis-card-tourists" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.canadoctors.com/" />
   </url>
 </urlset>

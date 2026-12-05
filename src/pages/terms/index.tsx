@@ -9,7 +9,7 @@ function Terms() {
         <title>Términos y Condiciones | CanaDoctors</title>
         <meta name="description" content="Términos y condiciones de uso de la plataforma CanaDoctors. Consentimiento de uso de la aplicación web y móvil para cannabis medicinal." />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://canadoctors.com/terms/" />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/terms/" />
       </Head>
       <div className="w-full h-[100vh] bg-[#F3F4F6] overflow-hidden relative flex">
         <div className="absolute overflow-auto inset-0 bg-gradient-to-b">

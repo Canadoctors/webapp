@@ -23,16 +23,16 @@ export default function ProgramaEncrucijadaPage() {
         <meta name="keywords" content="cannabis medicinal puerto rico 2026, mercado cannabis PR, estadísticas cannabis puerto rico, JRCM, V2A Consulting, programa cannabis medicinal" />
         <meta name="author" content="CanaDoctors" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://canadoctors.com/blog/es/cannabis-medicinal-puerto-rico-programa-encrucijada-2026" />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/blog/es/cannabis-medicinal-puerto-rico-programa-encrucijada-2026" />
         <meta property="og:title" content={articleTitle} />
         <meta property="og:description" content={articleDescription} />
         <meta property="og:type" content="article" />
-        <meta property="og:image" content="https://canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png" />
+        <meta property="og:image" content="https://www.canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png" />
         <meta property="og:locale" content="es_PR" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content="https://canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png" />
+        <meta name="twitter:image" content="https://www.canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png" />
         <meta property="article:published_time" content="2026-04-08T00:00:00Z" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, image: "https://canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png", author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", inLanguage: "es" }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, image: "https://www.canadoctors.com/images/blog/cannabis-medicinal-pr-encrucijada-2026.png", author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://www.canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", inLanguage: "es" }) }} />
       </Head>
       <SiteHeader />
       <div className="container mx-auto px-4 py-8 lg:px-8">

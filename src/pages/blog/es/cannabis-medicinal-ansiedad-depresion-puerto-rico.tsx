@@ -23,14 +23,14 @@ export default function AnsiedadDepresionPage() {
         <meta name="keywords" content="cannabis medicinal ansiedad, cannabis medicinal depresión, CBD ansiedad puerto rico, tratamiento ansiedad natural, salud mental cannabis PR" />
         <meta name="author" content="CanaDoctors" />
         <meta name="robots" content="index, follow" />
-        <link rel="canonical" href="https://canadoctors.com/blog/es/cannabis-medicinal-ansiedad-depresion-puerto-rico" />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/blog/es/cannabis-medicinal-ansiedad-depresion-puerto-rico" />
         <meta property="og:title" content={articleTitle} />
         <meta property="og:description" content={articleDescription} />
         <meta property="og:type" content="article" />
         <meta property="og:locale" content="es_PR" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta property="article:published_time" content="2026-04-08T00:00:00Z" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", dateModified: "2026-04-08", inLanguage: "es" }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: articleTitle, description: articleDescription, author: { "@type": "Organization", name: "CanaDoctors" }, publisher: { "@type": "Organization", name: "CanaDoctors", logo: { "@type": "ImageObject", url: "https://www.canadoctors.com/images/logosCD/logopositivo.svg" } }, datePublished: "2026-04-08", dateModified: "2026-04-08", inLanguage: "es" }) }} />
       </Head>
       <SiteHeader />
       <div className="container mx-auto px-4 py-8 lg:px-8">
