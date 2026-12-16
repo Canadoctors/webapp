@@ -272,3 +272,16 @@ a {
   initial-value: 0;
   inherits: false;
 }
+
+/* Texto de los artículos del blog (el plugin "typography" no está instalado, así que "prose" no hacía nada) */
+.article { @apply text-lg leading-relaxed text-brand-neutral/90; }
+.article p { @apply mb-5 text-pretty; }
+.article h2 { @apply mb-4 mt-12 text-2xl font-bold tracking-tight text-brand-neutral sm:text-3xl; }
+.article h3 { @apply mb-3 mt-8 text-xl font-semibold text-brand-neutral; }
+.article ul, .article ol { @apply mb-6; }
+.article table { @apply text-base; }
+.article [class*="rounded"][class*="p-"] > :last-child { @apply mb-0; }
+.article [class*="rounded"][class*="p-"] > :first-child { @apply mt-0; }
+.article .bg-brand-primary h2, .article .bg-brand-primary h3 { @apply text-white; }
+
+.article a.inline-flex { @apply h-auto min-h-11 whitespace-normal text-center; }

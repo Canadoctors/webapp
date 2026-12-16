@@ -5,8 +5,8 @@ import Head from "next/head"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { Footer } from "@/components/Footer"
 import { BlogSidebar } from "@/components/blog-sidebar"
 import { ShareButtons } from "@/components/share-buttons"
 
@@ -55,27 +55,27 @@ export default function CondicionesCalificanPage() {
       </Head>
 
       <SiteHeader />
-      <div className="container mx-auto px-4 py-8 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_350px] xl:gap-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 text-brand-neutral sm:px-6 md:py-14 lg:px-12">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="space-y-6">
-            <Card className="overflow-hidden">
-              <div className="aspect-video relative lg:aspect-[2/1]">
+            <article>
+              <header className="space-y-5">
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">{articleTitle}</h1>
+                <p className="text-brand-neutral/70">Publicado el 08/04/2026</p>
+                <ShareButtons url={currentUrl} title={articleTitle} />
+              </header>
+              <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl bg-gray-100">
                 <Image src="/images/blog/condiciones-cannabis-medicinal-pr.png" alt="Condiciones que califican para cannabis medicinal en Puerto Rico" fill className="object-cover" priority />
               </div>
-              <CardHeader className="space-y-4">
-                <CardTitle className="text-2xl lg:text-3xl font-bold leading-tight">{articleTitle}</CardTitle>
-                <p className="text-sm text-muted-foreground">Publicado el 08/04/2026</p>
-                <ShareButtons url={currentUrl} title={articleTitle} />
-              </CardHeader>
-              <CardContent className="prose prose-lg prose-green max-w-none">
+              <div className="article mt-10">
 
                 {/* Disclaimer */}
-                <div className="bg-amber-50 p-5 rounded-lg border-l-4 border-amber-500 mb-8">
+                <div className="bg-gray-100 p-5 rounded-lg mb-8">
                   <p className="text-sm"><strong>Aviso importante:</strong> CanaDoctors es una plataforma tecnológica que conecta pacientes con médicos certificados. No proporcionamos diagnósticos, tratamientos ni consejos médicos. Toda decisión de tratamiento debe ser tomada por un médico autorizado conforme al Reglamento 9038 y la Ley 42-2017 del Departamento de Salud de Puerto Rico.</p>
                 </div>
 
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">Introducción</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Introducción</h2>
                   <p className="text-lg leading-relaxed mb-4">
                     El Programa de Cannabis Medicinal de Puerto Rico, establecido bajo la <strong>Ley Núm. 42-2017</strong> y regulado por el <strong>Reglamento 9038</strong>, define una lista específica de condiciones debilitantes que califican a los pacientes para obtener una tarjeta de cannabis medicinal. Según datos de la Junta Reglamentadora de Cannabis Medicinal (JRCM), el programa cuenta con más de 108,000 pacientes activos.
                   </p>
@@ -85,13 +85,13 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">Las 25 Condiciones Debilitantes Reconocidas</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Las 25 Condiciones Debilitantes Reconocidas</h2>
                   <p className="mb-4">Según el Reglamento 9038 de la JRCM, las siguientes condiciones califican para el uso de cannabis medicinal en Puerto Rico:</p>
                 </div>
 
                 {/* Condiciones mentales */}
-                <div className="mb-8 bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
-                  <h3 className="text-lg font-semibold mb-3 text-green-700">Condiciones de Salud Mental</h3>
+                <div className="mb-8 bg-brand-secondary/10 p-6 rounded-lg">
+                  <h3 className="text-lg font-semibold mb-3 text-brand-primary">Condiciones de Salud Mental</h3>
                   <p className="mb-3">Las condiciones psicológicas representaron el <strong>61% de todas las recomendaciones</strong> en 2025, según el estudio de V2A Consulting para la JRCM:</p>
                   <ul className="list-disc pl-6 space-y-2">
                     <li><strong>Desórdenes de Ansiedad</strong> (según definidos en el DSM-V) — Estudios como el de Blessing et al. (2015, <em>Neurotherapeutics</em>) demuestran que el CBD tiene propiedades ansiolíticas significativas.</li>
@@ -104,8 +104,8 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 {/* Condiciones de dolor */}
-                <div className="mb-8 bg-blue-50 p-6 rounded-lg border-l-4 border-blue-500">
-                  <h3 className="text-lg font-semibold mb-3 text-blue-700">Condiciones de Dolor y Musculoesqueléticas</h3>
+                <div className="mb-8 bg-brand-secondary/10 p-6 rounded-lg">
+                  <h3 className="text-lg font-semibold mb-3 text-brand-primary">Condiciones de Dolor y Musculoesqueléticas</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li><strong>Dolor crónico</strong> — La National Academies of Sciences (2017) concluyó que existe evidencia sustancial de que el cannabis es efectivo para el dolor crónico en adultos.</li>
                     <li><strong>Artritis</strong> — Blake et al. (2006, <em>Rheumatology</em>) encontraron mejoras significativas en el dolor y la calidad del sueño.</li>
@@ -118,8 +118,8 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 {/* Condiciones neurológicas */}
-                <div className="mb-8 bg-purple-50 p-6 rounded-lg border-l-4 border-purple-500">
-                  <h3 className="text-lg font-semibold mb-3 text-purple-700">Condiciones Neurológicas y Degenerativas</h3>
+                <div className="mb-8 bg-brand-secondary/10 p-6 rounded-lg">
+                  <h3 className="text-lg font-semibold mb-3 text-brand-primary">Condiciones Neurológicas y Degenerativas</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li><strong>Epilepsia</strong> — Devinsky et al. (2017, <em>New England Journal of Medicine</em>) demostraron que el CBD redujo las convulsiones en un 39% en pacientes con síndrome de Dravet.</li>
                     <li><strong>Alzheimer</strong></li>
@@ -131,7 +131,7 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 {/* Otras condiciones */}
-                <div className="mb-8 bg-gray-50 p-6 rounded-lg border-l-4 border-gray-400">
+                <div className="mb-8 bg-gray-50 p-6 rounded-lg border-gray-400">
                   <h3 className="text-lg font-semibold mb-3 text-gray-700">Otras Condiciones</h3>
                   <ul className="list-disc pl-6 space-y-2">
                     <li><strong>Cáncer</strong> y el tratamiento de quimioterapia — Whiting et al. (2015, <em>JAMA</em>) encontraron evidencia de que los cannabinoides reducen náuseas y vómitos inducidos por quimioterapia.</li>
@@ -146,7 +146,7 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">¿Cómo saber si mi condición califica?</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">¿Cómo saber si mi condición califica?</h2>
                   <p className="text-lg leading-relaxed mb-4">
                     Si padeces alguna de las condiciones listadas, el siguiente paso es una <strong>evaluación médica con un profesional certificado</strong>. El médico autorizado evaluará tu historial clínico y determinará si el cannabis medicinal es una alternativa terapéutica apropiada para tu caso.
                   </p>
@@ -156,7 +156,7 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">Requisitos para pacientes</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Requisitos para pacientes</h2>
                   <ul className="list-disc pl-6 space-y-2 mb-4">
                     <li>Ser mayor de 21 años (menores requieren 2 recomendaciones médicas + autorización de padres)</li>
                     <li>Tener una condición debilitante de la lista oficial</li>
@@ -167,16 +167,16 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">Obtén tu tarjeta con CanaDoctors</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Obtén tu tarjeta con CanaDoctors</h2>
                   <p className="text-lg leading-relaxed mb-4">
                     En CanaDoctors te conectamos con médicos certificados que evaluarán tu condición y te guiarán en todo el proceso para obtener tu tarjeta de cannabis medicinal en Puerto Rico.
                   </p>
                 </div>
 
-                <div className="text-center bg-gradient-to-r from-green-600 to-green-500 p-8 rounded-xl">
+                <div className="text-center bg-brand-primary p-8 rounded-xl">
                   <h3 className="text-xl font-bold text-white mb-2">¿Tu condición califica?</h3>
-                  <p className="text-green-100 mb-4">Consulta con un médico certificado hoy mismo.</p>
-                  <Button asChild className="bg-white text-green-700 hover:bg-green-50 rounded-full px-8">
+                  <p className="text-white/90 mb-4">Consulta con un médico certificado hoy mismo.</p>
+                  <Button asChild className="bg-white text-brand-primary hover:bg-brand-secondary/10 rounded-full px-8">
                     <Link href="https://form.canadoctors.com/">Solicitar Evaluación Médica</Link>
                   </Button>
                 </div>
@@ -196,7 +196,7 @@ export default function CondicionesCalificanPage() {
                 </div>
 
                 {/* Disclaimer bottom */}
-                <div className="mt-6 bg-amber-50 p-5 rounded-lg border-l-4 border-amber-500">
+                <div className="mt-6 bg-gray-100 p-5 rounded-lg">
                   <p className="text-sm"><strong>Descargo de responsabilidad:</strong> Este artículo es meramente informativo. CanaDoctors es una plataforma que conecta pacientes con médicos certificados y no ofrece diagnósticos ni consejos médicos. Consulta siempre con un profesional de la salud autorizado.</p>
                 </div>
 
@@ -205,12 +205,13 @@ export default function CondicionesCalificanPage() {
                     <Link href="/blog/es">← Volver al blog</Link>
                   </Button>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </article>
           </div>
           <BlogSidebar currentSlug="condiciones-que-califican-cannabis-medicinal-puerto-rico" />
         </div>
       </div>
+      <Footer />
     </>
   )
 }

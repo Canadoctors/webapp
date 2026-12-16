@@ -2,7 +2,6 @@ const nextConfig = {
   reactStrictMode: true,
   images: {
     remotePatterns: [
-      { protocol: "https", hostname: "strapi-dqjm.onrender.com" },
       { protocol: "https", hostname: "res.cloudinary.com" },
       { protocol: "http", hostname: "localhost" },
     ],
@@ -26,6 +25,11 @@ const nextConfig = {
         source: "/puerto-rico",
         destination: "/",
         permanent: true,
+      },
+      {
+        source: "/dispensarios/pr",
+        destination: "/dispensarios",
+        permanent: false,
       },
     ]
   },

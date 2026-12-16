@@ -76,7 +76,7 @@ export function GuideLayout({
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       </Head>
-      <SiteHeader />
+      <SiteHeader lang={lang} />
       <main lang={lang} className="bg-background">
         <section className="container mx-auto px-5 sm:px-6 lg:px-12 max-w-4xl pt-10 pb-8 md:pt-16">
           <nav aria-label="breadcrumb" className="text-sm text-brand-neutral/50 mb-6">
@@ -136,7 +136,7 @@ export function GuideLayout({
           <p className="mt-6 text-sm text-brand-neutral/50 leading-relaxed">{disclaimer}</p>
         </section>
       </main>
-      <Footer />
+      <Footer lang={lang} />
     </>
   )
 }

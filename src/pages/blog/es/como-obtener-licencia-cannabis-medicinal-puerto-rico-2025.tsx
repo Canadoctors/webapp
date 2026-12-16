@@ -5,8 +5,8 @@ import Head from "next/head"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { Footer } from "@/components/Footer"
 import { BlogSidebar } from "@/components/blog-sidebar"
 import { ShareButtons } from "@/components/share-buttons"
 
@@ -17,7 +17,7 @@ export default function LicenciaCannabisPage() {
     setCurrentUrl(window.location.href)
   }, [])
 
-  const articleTitle = "🩺 Cómo obtener tu licencia de cannabis medicinal en Puerto Rico: Guía paso a paso (2025)"
+  const articleTitle = "Cómo obtener tu licencia de cannabis medicinal en Puerto Rico: Guía paso a paso (2025)"
   const articleDescription =
     "Guía completa y actualizada para obtener tu licencia de cannabis medicinal en Puerto Rico de forma 100% online con CanaDoctors. Proceso rápido, seguro y legal."
 
@@ -93,34 +93,33 @@ export default function LicenciaCannabisPage() {
 
       <SiteHeader />
 
-      <div className="container mx-auto px-4 py-8 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_350px] xl:gap-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 text-brand-neutral sm:px-6 md:py-14 lg:px-12">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="space-y-6">
-            <Card className="overflow-hidden">
-              <div className="aspect-video relative lg:aspect-[2/1]">
+            <article>
+              <header className="space-y-5">
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">
+                  Cómo obtener tu licencia de cannabis medicinal en Puerto Rico: Guía paso a paso (2025)
+                </h1>
+
+                <p className="text-brand-neutral/70">Publicado el 07/01/2025</p>
+
+                <ShareButtons url={currentUrl} title={articleTitle} />
+              </header>
+              <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl bg-gray-100">
                 <Image
                   src="/images/blog/como-obtener-tu-licencia-canabis-medicinal-puerto-rico.png"
                   alt="Licencia de cannabis medicinal en Puerto Rico - Guía paso a paso"
                   fill
-                  className="object-cover transition-transform hover:scale-105 duration-500"
+                  className="object-cover"
                   priority
                 />
               </div>
 
-              <CardHeader className="space-y-4">
-                <CardTitle className="text-2xl lg:text-3xl font-bold leading-tight">
-                  🩺 Cómo obtener tu licencia de cannabis medicinal en Puerto Rico: Guía paso a paso (2025)
-                </CardTitle>
-
-                <p className="text-sm text-muted-foreground">Publicado el 07/01/2025</p>
-
-                <ShareButtons url={currentUrl} title={articleTitle} />
-              </CardHeader>
-
-              <CardContent className="prose prose-lg prose-green max-w-none">
+              <div className="article mt-10">
                 {/* Introducción */}
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700">Introducción</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Introducción</h2>
                   <p className="text-lg leading-relaxed mb-4">
                     El uso de cannabis medicinal en Puerto Rico está regulado desde 2017, y cada vez más pacientes
                     buscan alternativas naturales para tratar condiciones como dolor crónico, ansiedad, insomnio,
@@ -134,9 +133,9 @@ export default function LicenciaCannabisPage() {
                 </div>
 
                 {/* ¿Quién puede solicitar? */}
-                <div className="mb-8 bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700 flex items-center gap-2">
-                    ✅ ¿Quién puede solicitar la licencia de cannabis medicinal en Puerto Rico?
+                <div className="mb-8 bg-brand-secondary/10 p-6 rounded-lg">
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary flex items-center gap-2">
+                    ¿Quién puede solicitar la licencia de cannabis medicinal en Puerto Rico?
                   </h2>
                   <p className="mb-4">
                     Según la Ley Núm. 42-2017 y el reglamento vigente de la Junta Reglamentadora del Cannabis Medicinal,
@@ -156,8 +155,8 @@ export default function LicenciaCannabisPage() {
 
                 {/* Requisitos principales */}
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700 flex items-center gap-2">
-                    🧾 Requisitos principales
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary flex items-center gap-2">
+                    Requisitos principales
                   </h2>
                   <p className="mb-4">Para obtener la licencia, se necesita:</p>
                   <ul className="list-disc pl-6 space-y-2 mb-4">
@@ -167,9 +166,9 @@ export default function LicenciaCannabisPage() {
                     <li>Copia de una identificación válida (licencia de conducir o tarjeta electoral).</li>
                     <li>Foto tipo pasaporte.</li>
                   </ul>
-                  <div className="bg-yellow-50 p-4 rounded-lg border-l-4 border-yellow-500">
+                  <div className="bg-gray-100 p-4 rounded-lg">
                     <p className="text-sm">
-                      <strong>⚠️ Importante:</strong> la foto debe ser en formato 4x4, con fondo claro, sin gorras,
+                      <strong>Importante:</strong> la foto debe ser en formato 4x4, con fondo claro, sin gorras,
                       sombreros, ni accesorios con brillo o lentejuelas, para que sea aceptada por el Departamento de
                       Salud.
                     </p>
@@ -178,28 +177,28 @@ export default function LicenciaCannabisPage() {
 
                 {/* Proceso paso a paso */}
                 <div className="mb-8">
-                  <h2 className="text-xl font-semibold mb-6 text-green-700 flex items-center gap-2">
-                    🩺 Paso a paso para obtener tu licencia (100% digital con CanaDoctors)
+                  <h2 className="text-xl font-semibold mb-6 text-brand-primary flex items-center gap-2">
+                    Paso a paso para obtener tu licencia (100% digital con CanaDoctors)
                   </h2>
 
                   <div className="space-y-6">
                     {/* Paso 1 */}
-                    <div className="flex gap-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                      <div className="flex-shrink-0 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">
+                    <div className="flex gap-4 p-4 bg-brand-secondary/10 rounded-lg">
+                      <div className="flex-shrink-0 w-8 h-8 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold">
                         1
                       </div>
                       <div>
                         <h3 className="font-semibold mb-2">Registrate y completá el formulario inicial</h3>
                         <p className="mb-3">Accedé a nuestro sistema e ingresá tus datos personales.</p>
-                        <Button asChild className="bg-green-600 hover:bg-green-700">
-                          <Link href="https://form.canadoctors.com/">👉 Registrarme en CanaDoctors</Link>
+                        <Button asChild className="bg-brand-primary hover:bg-brand-primary/90">
+                          <Link href="https://form.canadoctors.com/">Registrarme en CanaDoctors</Link>
                         </Button>
                       </div>
                     </div>
 
                     {/* Paso 2 */}
-                    <div className="flex gap-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                      <div className="flex-shrink-0 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">
+                    <div className="flex gap-4 p-4 bg-brand-secondary/10 rounded-lg">
+                      <div className="flex-shrink-0 w-8 h-8 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold">
                         2
                       </div>
                       <div>
@@ -212,8 +211,8 @@ export default function LicenciaCannabisPage() {
                     </div>
 
                     {/* Paso 3 */}
-                    <div className="flex gap-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                      <div className="flex-shrink-0 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">
+                    <div className="flex gap-4 p-4 bg-brand-secondary/10 rounded-lg">
+                      <div className="flex-shrink-0 w-8 h-8 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold">
                         3
                       </div>
                       <div>
@@ -226,8 +225,8 @@ export default function LicenciaCannabisPage() {
                     </div>
 
                     {/* Paso 4 */}
-                    <div className="flex gap-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                      <div className="flex-shrink-0 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">
+                    <div className="flex gap-4 p-4 bg-brand-secondary/10 rounded-lg">
+                      <div className="flex-shrink-0 w-8 h-8 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold">
                         4
                       </div>
                       <div>
@@ -242,8 +241,8 @@ export default function LicenciaCannabisPage() {
                     </div>
 
                     {/* Paso 5 */}
-                    <div className="flex gap-4 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
-                      <div className="flex-shrink-0 w-8 h-8 bg-blue-500 text-white rounded-full flex items-center justify-center font-bold">
+                    <div className="flex gap-4 p-4 bg-brand-secondary/10 rounded-lg">
+                      <div className="flex-shrink-0 w-8 h-8 bg-brand-primary text-white rounded-full flex items-center justify-center font-bold">
                         5
                       </div>
                       <div>
@@ -259,8 +258,8 @@ export default function LicenciaCannabisPage() {
 
                 {/* Condiciones que califican */}
                 <div className="mb-8 bg-gray-50 p-6 rounded-lg">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700 flex items-center gap-2">
-                    💡 ¿Qué condiciones califican?
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary flex items-center gap-2">
+                    ¿Qué condiciones califican?
                   </h2>
                   <p className="mb-4">Algunas de las condiciones aprobadas por el Departamento de Salud incluyen:</p>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-2 mb-4">
@@ -282,45 +281,45 @@ export default function LicenciaCannabisPage() {
                   <Button
                     asChild
                     variant="outline"
-                    className="border-green-600 text-green-600 hover:bg-green-50 bg-transparent"
+                    className="border-gray-200 text-brand-primary hover:bg-brand-secondary/10 bg-transparent"
                   >
-                    <Link href="https://www.salud.pr.gov/CMS/364">👉 Ver lista completa de condiciones y agendar mi cita</Link>
+                    <Link href="https://www.salud.pr.gov/CMS/364">Ver lista completa de condiciones y agendar mi cita</Link>
                   </Button>
                 </div>
 
                 {/* Por qué elegir CanaDoctors */}
-                <div className="mb-8 bg-green-50 p-6 rounded-lg border-l-4 border-green-500">
-                  <h2 className="text-xl font-semibold mb-4 text-green-700 flex items-center gap-2">
-                    🤝 ¿Por qué elegir CanaDoctors?
+                <div className="mb-8 bg-brand-secondary/10 p-6 rounded-lg">
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary flex items-center gap-2">
+                    ¿Por qué elegir CanaDoctors?
                   </h2>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
                     <div className="flex items-center gap-2">
-                      <span className="text-green-600">✅</span>
+                      <span className="text-brand-primary"></span>
                       <span>Médicos certificados por la Junta</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-green-600">✅</span>
+                      <span className="text-brand-primary"></span>
                       <span>Atención 100% remota</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-green-600">✅</span>
+                      <span className="text-brand-primary"></span>
                       <span>Seguridad y confidencialidad total</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-green-600">✅</span>
+                      <span className="text-brand-primary"></span>
                       <span>Soporte técnico y seguimiento personalizado</span>
                     </div>
                     <div className="flex items-center gap-2 md:col-span-2">
-                      <span className="text-green-600">✅</span>
+                      <span className="text-brand-primary"></span>
                       <span>Seguimiento de tu trámite en línea hasta que el Departamento de Salud apruebe tu licencia</span>
                     </div>
                   </div>
                 </div>
 
                 {/* Call to Action Final */}
-                <div className="mb-8 bg-gradient-to-r from-green-600 to-green-700 text-white p-8 rounded-lg text-center">
+                <div className="mb-8 bg-brand-primary text-white p-8 rounded-lg text-center">
                   <h2 className="text-2xl font-bold mb-4 flex items-center justify-center gap-2">
-                    📲 Empezá tu proceso hoy
+                    Empezá tu proceso hoy
                   </h2>
                   <p className="text-lg mb-6">
                     Obtener tu licencia nunca fue tan fácil.
@@ -328,28 +327,28 @@ export default function LicenciaCannabisPage() {
                     En CanaDoctors te acompañamos en todo el camino.
                   </p>
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                    <Button asChild size="lg" className="bg-white text-green-700 hover:bg-gray-100">
-                      <Link href="https://form.canadoctors.com/">👉 Solicitá tu evaluación médica ahora</Link>
+                    <Button asChild size="lg" className="bg-white text-brand-primary hover:bg-gray-100">
+                      <Link href="https://form.canadoctors.com/">Solicitá tu evaluación médica ahora</Link>
                     </Button>
                     <Button
                       asChild
                       size="lg"
                       variant="outline"
-                      className="border-white text-white hover:bg-white hover:text-green-700 bg-transparent"
+                      className="border-white text-white hover:bg-white hover:text-brand-primary bg-transparent"
                     >
                     <Link
   href="https://wa.me/17876062892?text=Hola%2C%20quer%C3%ADa%20informaci%C3%B3n%20para%20obtener%20mi%20licencia%20o%20renovar%20la%20m%C3%ADa"
   target="_blank"
   rel="noopener noreferrer"
 >
-  👉 Consultá a nuestro equipo por WhatsApp
+  Consultá a nuestro equipo por WhatsApp
 </Link>
 
                     </Button>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </article>
 
             <Button variant="outline" size="lg" asChild className="mt-8 bg-transparent">
               <Link href="/blog/es" className="flex items-center gap-2">
@@ -377,6 +376,7 @@ export default function LicenciaCannabisPage() {
           </aside>
         </div>
       </div>
+      <Footer />
     </>
   )
 }

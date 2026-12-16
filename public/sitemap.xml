@@ -160,4 +160,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.canadoctors.com/en/puerto-rico-medical-cannabis-card-tourists" />
     <xhtml:link rel="alternate" hreflang="es" href="https://www.canadoctors.com/" />
   </url>
+  <url>
+    <loc>https://www.canadoctors.com/dispensarios</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://www.canadoctors.com/en</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
 </urlset>

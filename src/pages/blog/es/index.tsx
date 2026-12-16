@@ -3,36 +3,10 @@
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import type { Metadata } from "next"
-import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+import Head from "next/head"
 import { SiteHeader } from "@/components/site-header"
-import { BlogSidebar } from "@/components/blog-sidebar"
-import { Parallax, ParallaxProvider } from "react-scroll-parallax"
+import { Footer } from "@/components/Footer"
 
-export const metadata: Metadata = {
-  title: "Blog de Cannabis Medicinal | CanaDoctors Puerto Rico",
-  description:
-    "Artículos informativos sobre cannabis medicinal en Puerto Rico. Guías, consejos y noticias actualizadas para pacientes y profesionales de la salud.",
-  keywords:
-    "blog cannabis medicinal, artículos cannabis puerto rico, información cannabis medicinal, guías cannabis PR",
-  openGraph: {
-    title: "Blog de Cannabis Medicinal | CanaDoctors Puerto Rico",
-    description:
-      "Artículos informativos sobre cannabis medicinal en Puerto Rico. Guías, consejos y noticias actualizadas.",
-    url: "https://www.canadoctors.com/blog/es",
-    siteName: "CanaDoctors",
-    images: [
-      {
-        url: "https://www.canadoctors.com/og-blog-cannabis-medicinal.jpg",
-        width: 1200,
-        height: 630,
-      },
-    ],
-    locale: "es-PR",
-    type: "website",
-  },
-}
 
 const blogArticles = [
   {
@@ -182,117 +156,48 @@ const blogArticles = [
 
 export default function BlogIndex() {
   const [selectedCategory, setSelectedCategory] = useState<string>("Todos")
-
-  const categories = ["Todos", "Guías", "Educación", "Tecnología", "Industria"]
-
-  const filteredArticles =
-    selectedCategory === "Todos"
-      ? blogArticles
-      : blogArticles.filter((article) => article.category === selectedCategory)
+  const categories = ["Todos", ...new Set(blogArticles.map((a) => a.category))]
+  const filteredArticles = selectedCategory === "Todos" ? blogArticles : blogArticles.filter((a) => a.category === selectedCategory)
 
   return (
-    <ParallaxProvider>
-      <>
-        <SiteHeader />
-        <div className="container mx-auto px-4 py-8 lg:px-8">
-          <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_350px] xl:gap-8">
-            <div className="space-y-8">
-              {/* Header */}
-              <div className="text-center space-y-4">
-                <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl md:text-6xl">
-                  Blog de Cannabis Medicinal
-                </h1>
-                <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                  Información actualizada, guías prácticas y consejos de expertos sobre cannabis medicinal en Puerto
-                  Rico
-                </p>
-              </div>
+    <>
+      <Head>
+        <title>Blog de cannabis medicinal en Puerto Rico | CanaDoctors</title>
+        <meta name="description" content="Guías sobre la licencia de cannabis medicinal, la ley y el programa en Puerto Rico." />
+        <link key="canonical" rel="canonical" href="https://www.canadoctors.com/blog/es" />
+      </Head>
+      <SiteHeader />
+      <main className="mx-auto max-w-6xl px-5 py-12 text-brand-neutral sm:px-6 md:py-16 lg:px-12">
+        <h1 className="text-4xl font-bold tracking-tight text-balance sm:text-5xl">Blog de cannabis medicinal</h1>
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-brand-neutral/80">Guías sobre la licencia, la ley y el programa en Puerto Rico.</p>
 
-              {/* Category Filter */}
-              <div className="flex flex-wrap gap-2 justify-center">
-                {categories.map((category) => (
-                  <Button
-                    key={category}
-                    variant={selectedCategory === category ? "default" : "outline"}
-                    onClick={() => setSelectedCategory(category)}
-                    className="rounded-full"
-                  >
-                    {category}
-                  </Button>
-                ))}
-              </div>
-
-              {/* Articles Grid */}
-              <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-                {filteredArticles.map((article, index) => (
-                  <Parallax key={article.id} translateY={[10, -10]}>
-                    <Card className="transition-all duration-300 hover:shadow-lg overflow-hidden h-full">
-                      <div className="aspect-video relative">
-                        <Image
-                          src={article.cover.url || "/placeholder.svg"}
-                          alt={article.cover.alternativeText}
-                          layout="fill"
-                          objectFit="cover"
-                          className="transition-transform hover:scale-105 duration-500"
-                        />
-                        <div className="absolute top-4 left-4">
-                          <span className="bg-primary text-primary-foreground px-3 py-1 rounded-full text-sm font-medium">
-                            {article.category}
-                          </span>
-                        </div>
-                      </div>
-                      <CardHeader>
-                        <CardTitle className="line-clamp-2 text-lg">
-                          <Link href={`/blog/es/${article.slug}`} className="hover:underline">
-                            {article.title}
-                          </Link>
-                        </CardTitle>
-                        <p className="text-sm text-muted-foreground">
-                          Publicado el {new Date(article.publishedAt).toLocaleDateString("es-PR")}
-                        </p>
-                      </CardHeader>
-                      <CardContent className="flex-1 flex flex-col">
-                        <p className="line-clamp-3 mb-4 flex-1">{article.description}</p>
-                        <Button variant="outline" asChild className="w-full bg-transparent">
-                          <Link href={`/blog/es/${article.slug}`}>Leer artículo completo</Link>
-                        </Button>
-                      </CardContent>
-                    </Card>
-                  </Parallax>
-                ))}
-              </div>
-
-              {/* CTA Section */}
-              <div className="bg-gradient-to-r from-primary to-primary/80 rounded-2xl p-8 text-center text-primary-foreground">
-                <h2 className="text-2xl font-bold mb-4">¿Necesitas ayuda con tu tratamiento?</h2>
-                <p className="mb-6 opacity-90">
-                  Nuestros médicos certificados están listos para ayudarte a obtener tu licencia de cannabis medicinal
-                </p>
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button size="lg" variant="secondary" asChild>
-                    <Link href="https://form.canadoctors.com/">Solicitar Evaluación Médica</Link>
-                  </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    className="text-white border-white hover:bg-white/10 bg-transparent"
-                    asChild
-                  >
-                    <Link href="https://wa.me/17876062892?text=Hola%2C%20quisiera%20información%20sobre%20cannabis%20medicinal">
-                      Consultar por WhatsApp
-                    </Link>
-                  </Button>
-                </div>
-              </div>
-            </div>
-
-            {/* Sidebar */}
-            <aside className="lg:sticky lg:top-24 lg:self-start">
-              <BlogSidebar currentSlug="" />
-            </aside>
-          </div>
+        <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Categorías">
+          {categories.map((c) => (
+            <button
+              key={c}
+              type="button"
+              aria-pressed={selectedCategory === c}
+              onClick={() => setSelectedCategory(c)}
+              className={`h-11 rounded-full border px-5 font-medium ${selectedCategory === c ? "border-brand-primary bg-brand-primary text-white" : "border-gray-200 bg-white hover:border-brand-primary hover:text-brand-primary"}`}
+            >
+              {c}
+            </button>
+          ))}
         </div>
-      </>
-    </ParallaxProvider>
+
+        <div className="mt-10 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {filteredArticles.map((a) => (
+            <Link key={a.id} href={`/blog/es/${a.slug}`} className="group block">
+              <span className="relative block aspect-[16/10] overflow-hidden rounded-2xl bg-gray-100">
+                <Image src={a.cover.url || "/placeholder.svg"} alt={a.cover.alternativeText} fill sizes="(min-width: 1024px) 340px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+              </span>
+              <h2 className="mt-4 text-lg font-semibold leading-snug group-hover:text-brand-primary">{a.title}</h2>
+              <p className="mt-2 leading-relaxed text-brand-neutral/75">{a.description}</p>
+            </Link>
+          ))}
+        </div>
+      </main>
+      <Footer />
+    </>
   )
 }

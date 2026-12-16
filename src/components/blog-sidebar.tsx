@@ -1,73 +1,32 @@
 import Link from "next/link"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
-import { Button } from "@/components/ui/button"
-import { FileText, ExternalLink, Clock, Newspaper } from "lucide-react"
 import { useRelatedArticles } from "@/hooks/use-related-articles"
-import { Skeleton } from "@/components/ui/skeleton"
 
-interface BlogSidebarProps {
-  currentSlug: string
-}
-
-export function BlogSidebar({ currentSlug }: BlogSidebarProps) {
-  const { articles, loading } = useRelatedArticles(currentSlug)
+export function BlogSidebar({ currentSlug }: { currentSlug: string }) {
+  const { articles } = useRelatedArticles(currentSlug)
 
   return (
-    <div className="space-y-6">
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-xl">Enlaces Rápidos</CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-4">
-          <Button variant="outline" className="w-full justify-start" asChild>
-            <Link href="https://form.canadoctors.com/">
-              <FileText className="mr-2 h-4 w-4" />
-              Obtén tu licencia hoy
-            </Link>
-          </Button>
-          <Button variant="outline" className="w-full justify-start" asChild>
-            <Link href="https://app.canadoctors.com/estado">
-              <Clock className="mr-2 h-4 w-4" />
-              Consultar estado de mi trámite
-            </Link>
-          </Button>
-          <Button variant="outline" className="w-full justify-start" asChild>
-            <Link href="https://cannabismedicinal.pr.gov/" target="_blank">
-              <ExternalLink className="mr-2 h-4 w-4" />
-              Junta de Cannabis Medicinal PR
-            </Link>
-          </Button>
-        </CardContent>
-      </Card>
+    <div className="space-y-10 lg:sticky lg:top-28 lg:self-start">
+      <div className="rounded-2xl border border-brand-secondary/25 bg-brand-secondary/10 p-6">
+        <p className="text-xl font-bold leading-snug">Tu licencia, en línea por $49</p>
+        <p className="mt-2 text-brand-neutral/80">Consulta por videollamada y trámite incluido.</p>
+        <a href="https://form.canadoctors.com/" className="mt-5 flex h-12 items-center justify-center rounded-full bg-brand-primary px-6 font-medium text-white hover:bg-brand-primary/90">
+          Empezar
+        </a>
+        <a href="https://app.canadoctors.com/estado" className="mt-4 block text-center font-medium text-brand-primary underline underline-offset-4">Consultar mi trámite</a>
+      </div>
 
-      <Card>
-        <CardHeader>
-          <CardTitle className="text-xl">Artículos Relacionados</CardTitle>
-        </CardHeader>
-        <CardContent className="space-y-4">
-          {loading ? (
-            <>
-              <Skeleton className="h-10 w-full" />
-              <Skeleton className="h-10 w-full" />
-              <Skeleton className="h-10 w-full" />
-            </>
-          ) : articles.length > 0 ? (
-            articles.map((article) => (
-              <div key={article.id} className="space-y-2">
-                <Button variant="ghost" className="w-full justify-start text-left" asChild>
-                  <Link href={`/blog/es/${article.slug}`}>
-                    <Newspaper className="mr-2 h-4 w-4 shrink-0" />
-                    <span className="line-clamp-2">{article.title}</span>
-                  </Link>
-                </Button>
-                <p className="text-sm text-muted-foreground line-clamp-2 pl-6">{article.description}</p>
-              </div>
-            ))
-          ) : (
-            <p className="text-sm text-muted-foreground">No hay artículos relacionados</p>
-          )}
-        </CardContent>
-      </Card>
+      {articles.length > 0 && (
+        <nav aria-label="Otros artículos">
+          <p className="text-lg font-semibold">Sigue leyendo</p>
+          <ul className="mt-3 divide-y divide-gray-200 border-y border-gray-200">
+            {articles.map((a) => (
+              <li key={a.id}>
+                <Link href={`/blog/es/${a.slug}`} className="block py-4 leading-snug hover:text-brand-primary hover:underline">{a.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
     </div>
   )
 }

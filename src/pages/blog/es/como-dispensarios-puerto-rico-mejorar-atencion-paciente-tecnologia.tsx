@@ -5,8 +5,8 @@ import Head from "next/head"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { Footer } from "@/components/Footer"
 import { BlogSidebar } from "@/components/blog-sidebar"
 import { ShareButtons } from "@/components/share-buttons"
 
@@ -135,33 +135,32 @@ export default function DispensariosTecnologiaAtencionPaciente() {
 
       <SiteHeader />
 
-      <div className="container mx-auto px-4 py-8 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_350px] xl:gap-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 text-brand-neutral sm:px-6 md:py-14 lg:px-12">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="space-y-6">
-            <Card className="overflow-hidden">
-              <div className="aspect-video relative lg:aspect-[2/1]">
+            <article>
+              <header className="space-y-5">
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">
+                  Cómo los dispensarios en Puerto Rico pueden mejorar la atención al paciente con tecnología y
+                  seguimiento en tiempo real
+                </h1>
+                <p className="text-brand-neutral/70">Publicado el 01/07/2025</p>
+                <ShareButtons url={currentUrl} title={title} />
+              </header>
+              <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl bg-gray-100">
                 <Image
                   src="/images/blog/como-dispensarios-puerto-rico-mejorar-atencion-paciente-tecnologia.png"
                   alt="Dispensarios de cannabis medicinal en Puerto Rico mejorando atención con tecnología"
                   fill
-                  className="object-cover transition-transform hover:scale-105 duration-500"
+                  className="object-cover"
                   priority
                 />
               </div>
 
-              <CardHeader className="space-y-4">
-                <CardTitle className="text-2xl lg:text-3xl font-bold text-gray-900 leading-tight">
-                  🌿 Cómo los dispensarios en Puerto Rico pueden mejorar la atención al paciente con tecnología y
-                  seguimiento en tiempo real
-                </CardTitle>
-                <p className="text-sm text-muted-foreground">Publicado el 01/07/2025</p>
-                <ShareButtons url={currentUrl} title={title} />
-              </CardHeader>
-
-              <CardContent className="prose prose-lg max-w-none">
+              <div className="article mt-10">
                 {/* Introducción */}
-                <div className="bg-blue-50 p-6 rounded-lg mb-8 border-l-4 border-blue-500">
-                  <h2 className="text-xl font-semibold mb-4 text-blue-800">Introducción</h2>
+                <div className="bg-brand-secondary/10 p-6 rounded-lg mb-8">
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Introducción</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
                     En el competitivo mercado del cannabis medicinal en Puerto Rico, brindar una atención personalizada,
                     eficiente y basada en datos se ha convertido en un factor clave para el éxito de los dispensarios.
@@ -178,10 +177,10 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* Orientación a pacientes */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    👥 Cómo orientar correctamente a los pacientes desde el dispensario
+                    Cómo orientar correctamente a los pacientes desde el dispensario
                   </h2>
 
-                  <div className="bg-green-50 p-6 rounded-lg mb-6">
+                  <div className="bg-brand-secondary/10 p-6 rounded-lg mb-6">
                     <p className="text-gray-700 leading-relaxed mb-4">
                       El <strong>rol del budtender</strong> ha evolucionado. Hoy es crucial que puedan acceder en tiempo
                       real al historial clínico del paciente, entender su tratamiento y recomendar productos adecuados
@@ -191,39 +190,39 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-4">
-                    <div className="bg-white p-4 rounded-lg border border-green-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                         <p className="text-gray-700">
                           Ver la información clínica relevante del paciente (con consentimiento).
                         </p>
                       </div>
                     </div>
-                    <div className="bg-white p-4 rounded-lg border border-green-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                         <p className="text-gray-700">Identificar productos compatibles con su tratamiento.</p>
                       </div>
                     </div>
-                    <div className="bg-white p-4 rounded-lg border border-green-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                         <p className="text-gray-700">
                           Acceder a documentación adjunta como autorizaciones, recetas y certificados.
                         </p>
                       </div>
                     </div>
-                    <div className="bg-white p-4 rounded-lg border border-green-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                         <p className="text-gray-700">
                           Actualizar documentación faltante directamente desde el perfil del paciente.
                         </p>
                       </div>
                     </div>
-                    <div className="bg-white p-4 rounded-lg border border-green-200 shadow-sm md:col-span-2">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm md:col-span-2">
                       <div className="flex items-start gap-3">
-                        <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                        <div className="w-2 h-2 bg-brand-primary rounded-full mt-2 flex-shrink-0"></div>
                         <p className="text-gray-700">Registrar notas de cada interacción para seguimiento futuro.</p>
                       </div>
                     </div>
@@ -233,19 +232,19 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* CRM y seguimiento */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    🧠 CRM y seguimiento automatizado: mejorando la experiencia del paciente
+                    CRM y seguimiento automatizado: mejorando la experiencia del paciente
                   </h2>
 
-                  <div className="bg-purple-50 p-6 rounded-lg mb-6 border-l-4 border-purple-500">
+                  <div className="bg-brand-secondary/10 p-6 rounded-lg mb-6">
                     <p className="text-gray-700 leading-relaxed mb-4">
                       CanaDoctors ofrece un <strong>CRM especializado para dispensarios</strong>, que permite:
                     </p>
                   </div>
 
                   <div className="space-y-4">
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-purple-200 shadow-sm">
-                      <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-purple-600 font-bold text-sm">1</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm">1</span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Alertas de vencimiento</h3>
@@ -253,9 +252,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-purple-200 shadow-sm">
-                      <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-purple-600 font-bold text-sm">2</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm">2</span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Recordatorios automáticos</h3>
@@ -265,9 +264,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-purple-200 shadow-sm">
-                      <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-purple-600 font-bold text-sm">3</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm">3</span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Segmentación inteligente</h3>
@@ -277,9 +276,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-purple-200 shadow-sm">
-                      <div className="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-purple-600 font-bold text-sm">4</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm">4</span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Flujos automatizados</h3>
@@ -290,7 +289,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                     </div>
                   </div>
 
-                  <div className="mt-6 p-4 bg-green-100 rounded-lg border-l-4 border-green-500">
+                  <div className="mt-6 p-4 bg-brand-secondary/10 rounded-lg">
                     <p className="text-gray-700">
                       Esto no solo mejora la atención, sino que también{" "}
                       <strong>aumenta la tasa de retención de pacientes</strong>, al evitar pérdidas por vencimientos o
@@ -302,19 +301,19 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* Trazabilidad y POS */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    🔗 Conexión con trazabilidad y POS
+                    Conexión con trazabilidad y POS
                   </h2>
 
-                  <div className="bg-orange-50 p-6 rounded-lg mb-6">
+                  <div className="bg-gray-100 p-6 rounded-lg mb-6">
                     <p className="text-gray-700 leading-relaxed mb-4">
                       La integración con sistemas de <strong>trazabilidad y puntos de venta (POS)</strong> permite:
                     </p>
                   </div>
 
                   <div className="grid md:grid-cols-2 gap-6">
-                    <div className="bg-white p-6 rounded-lg border border-orange-200 shadow-sm">
-                      <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
-                        <span className="text-2xl">✅</span>
+                    <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
+                        <span className="text-2xl"></span>
                       </div>
                       <h3 className="font-semibold text-gray-900 mb-2">Validación automática</h3>
                       <p className="text-gray-700 text-sm">
@@ -322,9 +321,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </p>
                     </div>
 
-                    <div className="bg-white p-6 rounded-lg border border-orange-200 shadow-sm">
-                      <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
-                        <span className="text-2xl">🔄</span>
+                    <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
+                        <span className="text-2xl"></span>
                       </div>
                       <h3 className="font-semibold text-gray-900 mb-2">Sincronización dual</h3>
                       <p className="text-gray-700 text-sm">
@@ -332,9 +331,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </p>
                     </div>
 
-                    <div className="bg-white p-6 rounded-lg border border-orange-200 shadow-sm">
-                      <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
-                        <span className="text-2xl">📦</span>
+                    <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
+                        <span className="text-2xl"></span>
                       </div>
                       <h3 className="font-semibold text-gray-900 mb-2">Trazabilidad completa</h3>
                       <p className="text-gray-700 text-sm">
@@ -342,16 +341,16 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </p>
                     </div>
 
-                    <div className="bg-white p-6 rounded-lg border border-orange-200 shadow-sm">
-                      <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
-                        <span className="text-2xl">🛡️</span>
+                    <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-12 h-12 bg-gray-100 rounded-lg flex items-center justify-center mb-4">
+                        <span className="text-2xl"></span>
                       </div>
                       <h3 className="font-semibold text-gray-900 mb-2">Prevención de errores</h3>
                       <p className="text-gray-700 text-sm">Prevenir errores de dispensación.</p>
                     </div>
                   </div>
 
-                  <div className="mt-6 p-4 bg-blue-100 rounded-lg border-l-4 border-blue-500">
+                  <div className="mt-6 p-4 bg-brand-secondary/10 rounded-lg">
                     <p className="text-gray-700">
                       Esto garantiza <strong>cumplimiento regulatorio</strong> y eficiencia operativa.
                     </p>
@@ -361,10 +360,10 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* Fidelización y marketing */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    🎯 Fidelización y marketing personalizado
+                    Fidelización y marketing personalizado
                   </h2>
 
-                  <div className="bg-pink-50 p-6 rounded-lg mb-6 border-l-4 border-pink-500">
+                  <div className="bg-pink-50 p-6 rounded-lg mb-6 border-pink-500">
                     <p className="text-gray-700 leading-relaxed">
                       Con la integración de <strong>email marketing y automatización</strong>, CanaDoctors permite:
                     </p>
@@ -373,7 +372,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                   <div className="space-y-4">
                     <div className="bg-white p-4 rounded-lg border border-pink-200 shadow-sm">
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-pink-600 text-xl">📧</span>
+                        <span className="text-pink-600 text-xl"></span>
                         <h3 className="font-semibold text-gray-900">Newsletters segmentados</h3>
                       </div>
                       <p className="text-gray-700 text-sm">
@@ -383,7 +382,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
 
                     <div className="bg-white p-4 rounded-lg border border-pink-200 shadow-sm">
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-pink-600 text-xl">🎁</span>
+                        <span className="text-pink-600 text-xl"></span>
                         <h3 className="font-semibold text-gray-900">Descuentos automáticos</h3>
                       </div>
                       <p className="text-gray-700 text-sm">
@@ -393,7 +392,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
 
                     <div className="bg-white p-4 rounded-lg border border-pink-200 shadow-sm">
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-pink-600 text-xl">🔄</span>
+                        <span className="text-pink-600 text-xl"></span>
                         <h3 className="font-semibold text-gray-900">Recuperación de pacientes</h3>
                       </div>
                       <p className="text-gray-700 text-sm">Realizar campañas de recuperación de pacientes inactivos.</p>
@@ -401,7 +400,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
 
                     <div className="bg-white p-4 rounded-lg border border-pink-200 shadow-sm">
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="text-pink-600 text-xl">📊</span>
+                        <span className="text-pink-600 text-xl"></span>
                         <h3 className="font-semibold text-gray-900">Encuestas automáticas</h3>
                       </div>
                       <p className="text-gray-700 text-sm">
@@ -410,7 +409,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                     </div>
                   </div>
 
-                  <div className="mt-6 p-4 bg-green-100 rounded-lg border-l-4 border-green-500">
+                  <div className="mt-6 p-4 bg-brand-secondary/10 rounded-lg">
                     <p className="text-gray-700">
                       Estas estrategias generan <strong>mayor engagement y ventas recurrentes</strong>, fortaleciendo la
                       comunidad de pacientes.
@@ -421,10 +420,10 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* Dashboards e indicadores */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    📊 Indicadores clave y dashboards para gerentes y dueños de cadena
+                    Indicadores clave y dashboards para gerentes y dueños de cadena
                   </h2>
 
-                  <div className="bg-indigo-50 p-6 rounded-lg mb-6">
+                  <div className="bg-brand-secondary/10 p-6 rounded-lg mb-6">
                     <p className="text-gray-700 leading-relaxed mb-4">
                       La plataforma cuenta con un <strong>dashboard de indicadores</strong> para la toma de decisiones
                       estratégicas. Entre los KPIs más usados:
@@ -432,41 +431,41 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                   </div>
 
                   <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">📈</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Pacientes activos</h3>
                       </div>
                       <p className="text-gray-600 text-xs">Cantidad de pacientes activos vs. inactivos.</p>
                     </div>
 
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">🕐</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Tiempo de atención</h3>
                       </div>
                       <p className="text-gray-600 text-xs">Tiempo promedio de atención por budtender.</p>
                     </div>
 
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">✅</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Vencimientos</h3>
                       </div>
                       <p className="text-gray-600 text-xs">Licencias por vencer en los próximos 30, 60 o 90 días.</p>
                     </div>
 
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">💰</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Ticket promedio</h3>
                       </div>
                       <p className="text-gray-600 text-xs">Ticket promedio por categoría de producto.</p>
                     </div>
 
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">👤</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Nuevos pacientes</h3>
                       </div>
                       <p className="text-gray-600 text-xs">
@@ -474,16 +473,16 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </p>
                     </div>
 
-                    <div className="bg-white p-4 rounded-lg border border-indigo-200 shadow-sm">
+                    <div className="bg-white p-4 rounded-lg border border-gray-200 shadow-sm">
                       <div className="flex items-center gap-2 mb-2">
-                        <span className="text-indigo-600">📦</span>
+                        <span className="text-brand-primary"></span>
                         <h3 className="font-semibold text-gray-900 text-sm">Top productos</h3>
                       </div>
                       <p className="text-gray-600 text-xs">Top productos dispensados por condición médica.</p>
                     </div>
                   </div>
 
-                  <div className="mt-6 p-4 bg-yellow-100 rounded-lg border-l-4 border-yellow-500">
+                  <div className="mt-6 p-4 bg-gray-100 rounded-lg">
                     <p className="text-gray-700">
                       Además, los dashboards son <strong>personalizables por sucursal</strong>, ideal para cadenas de
                       dispensarios que necesitan comparar rendimientos o unificar métricas.
@@ -494,10 +493,10 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 {/* Onboarding digital */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900 flex items-center gap-2">
-                    🛫 Onboarding digital para nuevos pacientes
+                    Onboarding digital para nuevos pacientes
                   </h2>
 
-                  <div className="bg-teal-50 p-6 rounded-lg mb-6 border-l-4 border-teal-500">
+                  <div className="bg-brand-secondary/10 p-6 rounded-lg mb-6">
                     <p className="text-gray-700 leading-relaxed">
                       CanaDoctors ofrece un <strong>onboarding digital personalizado</strong> para cada dispensario,
                       con:
@@ -505,9 +504,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                   </div>
 
                   <div className="space-y-4">
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-teal-200 shadow-sm">
-                      <div className="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-teal-600 font-bold text-sm">📋</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm"></span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Formularios precargados</h3>
@@ -517,9 +516,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-teal-200 shadow-sm">
-                      <div className="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-teal-600 font-bold text-sm">📷</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm"></span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Captura optimizada</h3>
@@ -529,9 +528,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-teal-200 shadow-sm">
-                      <div className="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-teal-600 font-bold text-sm">📅</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm"></span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Agenda integrada</h3>
@@ -539,9 +538,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-teal-200 shadow-sm">
-                      <div className="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-teal-600 font-bold text-sm">🔄</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm"></span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Registro automático</h3>
@@ -549,9 +548,9 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       </div>
                     </div>
 
-                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-teal-200 shadow-sm">
-                      <div className="w-8 h-8 bg-teal-100 rounded-full flex items-center justify-center flex-shrink-0">
-                        <span className="text-teal-600 font-bold text-sm">💬</span>
+                    <div className="flex items-start gap-4 p-4 bg-white rounded-lg border border-gray-200 shadow-sm">
+                      <div className="w-8 h-8 bg-brand-secondary/10 rounded-full flex items-center justify-center flex-shrink-0">
+                        <span className="text-brand-primary font-bold text-sm"></span>
                       </div>
                       <div>
                         <h3 className="font-semibold text-gray-900 mb-1">Seguimiento personalizado</h3>
@@ -562,7 +561,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                     </div>
                   </div>
 
-                  <div className="mt-6 p-4 bg-green-100 rounded-lg border-l-4 border-green-500">
+                  <div className="mt-6 p-4 bg-brand-secondary/10 rounded-lg">
                     <p className="text-gray-700">
                       Este flujo <strong>acelera la conversión de interesados en pacientes activos</strong>, sin
                       fricción.
@@ -571,7 +570,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 </div>
 
                 {/* Conclusión */}
-                <div className="bg-gradient-to-r from-green-50 to-blue-50 p-8 rounded-lg mb-8">
+                <div className="bg-brand-secondary/10 p-8 rounded-lg mb-8">
                   <h2 className="text-2xl font-bold mb-4 text-gray-900">Conclusión</h2>
                   <p className="text-gray-700 leading-relaxed mb-6">
                     Mejorar la atención al paciente en dispensarios de cannabis medicinal en Puerto Rico ya no es solo
@@ -585,7 +584,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                 </div>
 
                 {/* Call to action final */}
-                <div className="bg-gradient-to-r from-green-600 to-green-700 text-white p-8 rounded-lg text-center">
+                <div className="bg-brand-primary text-white p-8 rounded-lg text-center">
                   <h3 className="text-2xl font-bold mb-4">¿Querés conocer cómo CanaDoctors puede ayudarte?</h3>
                   <p className="text-lg mb-6 opacity-90">
                     Descubre cómo revolucionar la atención en tu dispensario con tecnología de vanguardia.
@@ -598,7 +597,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                       asChild
                       size="lg"
                       variant="outline"
-                      className="bg-transparent border-white text-white hover:bg-white hover:text-green-700"
+                      className="bg-transparent border-white text-white hover:bg-white hover:text-brand-primary"
                     >
                       <Link href="https://wa.me/17876062892?text=Hola%2C%20quiero%20una%20demo%20de%20CanaDoctors%20para%20mi%20dispensario">
                         Solicitar demo personalizada
@@ -606,8 +605,8 @@ export default function DispensariosTecnologiaAtencionPaciente() {
                     </Button>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </article>
 
             <Button variant="outline" size="lg" asChild className="mt-8 bg-transparent">
               <Link href="/blog/es" className="flex items-center gap-2">
@@ -635,6 +634,7 @@ export default function DispensariosTecnologiaAtencionPaciente() {
           </aside>
         </div>
       </div>
+      <Footer />
     </>
   )
 }

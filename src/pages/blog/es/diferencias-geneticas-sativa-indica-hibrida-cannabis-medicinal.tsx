@@ -5,8 +5,8 @@ import Head from "next/head"
 import Link from "next/link"
 import Image from "next/image"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { SiteHeader } from "@/components/site-header"
+import { Footer } from "@/components/Footer"
 import { BlogSidebar } from "@/components/blog-sidebar"
 import { ShareButtons } from "@/components/share-buttons"
 
@@ -88,33 +88,32 @@ export default function DiferenciasGeneticasCannabis() {
 
       <SiteHeader />
 
-      <div className="container mx-auto px-4 py-8 lg:px-8">
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_350px] xl:gap-8">
+      <div className="mx-auto max-w-6xl px-5 py-10 text-brand-neutral sm:px-6 md:py-14 lg:px-12">
+        <div className="grid grid-cols-1 gap-14 lg:grid-cols-[minmax(0,1fr)_260px]">
           <div className="space-y-6">
-            <Card className="overflow-hidden">
-              <div className="aspect-video relative lg:aspect-[2/1]">
+            <article>
+              <header className="space-y-5">
+                <h1 className="text-3xl font-bold leading-tight tracking-tight text-balance sm:text-4xl">
+                  Diferencias entre genéticas Sativa, Índica e Híbrida: ¿Cuál es mejor para tu tratamiento con
+                  cannabis medicinal?
+                </h1>
+                <p className="text-brand-neutral/70">Publicado el 01/07/2025</p>
+                <ShareButtons url={currentUrl} title={title} />
+              </header>
+              <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl bg-gray-100">
                 <Image
                   src="/images/blog/diferencias-geneticas-sativa-indica-hibrida-cannabis-medicinal.png"
                   alt="Diferencias entre genéticas de cannabis medicinal: Sativa, Índica e Híbrida"
                   fill
-                  className="object-cover transition-transform hover:scale-105 duration-500"
+                  className="object-cover"
                   priority
                 />
               </div>
 
-              <CardHeader className="space-y-4">
-                <CardTitle className="text-2xl lg:text-3xl font-bold text-gray-900">
-                  🌿 Diferencias entre genéticas Sativa, Índica e Híbrida: ¿Cuál es mejor para tu tratamiento con
-                  cannabis medicinal?
-                </CardTitle>
-                <p className="text-sm text-muted-foreground">Publicado el 01/07/2025</p>
-                <ShareButtons url={currentUrl} title={title} />
-              </CardHeader>
-
-              <CardContent className="prose prose-lg max-w-none">
+              <div className="article mt-10">
                 {/* Introducción */}
-                <div className="bg-green-50 p-6 rounded-lg mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-green-800">Introducción</h2>
+                <div className="bg-brand-secondary/10 p-6 rounded-lg mb-8">
+                  <h2 className="text-xl font-semibold mb-4 text-brand-primary">Introducción</h2>
                   <p className="text-gray-700 leading-relaxed">
                     El cannabis medicinal es una herramienta terapéutica cada vez más utilizada en Puerto Rico y el
                     mundo. Existen diferentes <strong>genéticas</strong> de cannabis, cada una con perfiles únicos de
@@ -130,12 +129,12 @@ export default function DiferenciasGeneticasCannabis() {
                 {/* Tabla comparativa */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900">
-                    🌱 ¿Qué diferencia a una sativa de una índica?
+                    ¿Qué diferencia a una sativa de una índica?
                   </h2>
                   <div className="overflow-x-auto">
                     <table className="w-full border-collapse border border-gray-300 text-sm">
                       <thead>
-                        <tr className="bg-green-100">
+                        <tr className="bg-brand-secondary/10">
                           <th className="border border-gray-300 p-3 text-left font-semibold">Característica</th>
                           <th className="border border-gray-300 p-3 text-left font-semibold">Sativa</th>
                           <th className="border border-gray-300 p-3 text-left font-semibold">Índica</th>
@@ -179,8 +178,8 @@ export default function DiferenciasGeneticasCannabis() {
                 </div>
 
                 {/* Respaldo científico */}
-                <div className="bg-blue-50 p-6 rounded-lg mb-8">
-                  <h2 className="text-2xl font-bold mb-4 text-blue-800">🧪 Respaldo científico: ¿cómo actúan?</h2>
+                <div className="bg-brand-secondary/10 p-6 rounded-lg mb-8">
+                  <h2 className="text-2xl font-bold mb-4 text-brand-primary">Respaldo científico: ¿cómo actúan?</h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
                     Las diferencias no solo son morfológicas. Cada variedad tiene un{" "}
                     <strong>perfil distinto de cannabinoides y terpenos</strong>, responsables de sus efectos.
@@ -200,8 +199,8 @@ export default function DiferenciasGeneticasCannabis() {
                       personalizadas.
                     </li>
                   </ul>
-                  <blockquote className="mt-4 p-4 bg-white rounded border-l-4 border-blue-500 italic">
-                    🧠 <em>Un estudio de Ethan Russo (2007)</em> sostiene que los efectos del cannabis están más ligados
+                  <blockquote className="mt-4 p-4 bg-white rounded italic">
+                    <em>Un estudio de Ethan Russo (2007)</em> sostiene que los efectos del cannabis están más ligados
                     a los <strong>terpenos y ratios THC/CBD</strong> que a la clasificación botánica clásica.
                   </blockquote>
                 </div>
@@ -209,13 +208,13 @@ export default function DiferenciasGeneticasCannabis() {
                 {/* Patologías por genética */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900">
-                    💊 ¿Qué patologías pueden tratarse con cada genética?
+                    ¿Qué patologías pueden tratarse con cada genética?
                   </h2>
 
                   <div className="grid md:grid-cols-3 gap-6">
                     {/* Sativa */}
-                    <div className="bg-yellow-50 p-6 rounded-lg">
-                      <h3 className="text-lg font-semibold mb-4 text-yellow-800">✔️ Sativa (estimulante y cerebral)</h3>
+                    <div className="bg-gray-100 p-6 rounded-lg">
+                      <h3 className="text-lg font-semibold mb-4 text-brand-primary">Sativa (estimulante y cerebral)</h3>
                       <ul className="space-y-2 text-gray-700">
                         <li>• Depresión</li>
                         <li>• Fatiga crónica</li>
@@ -226,8 +225,8 @@ export default function DiferenciasGeneticasCannabis() {
                     </div>
 
                     {/* Índica */}
-                    <div className="bg-purple-50 p-6 rounded-lg">
-                      <h3 className="text-lg font-semibold mb-4 text-purple-800">✔️ Índica (relajante y corporal)</h3>
+                    <div className="bg-brand-secondary/10 p-6 rounded-lg">
+                      <h3 className="text-lg font-semibold mb-4 text-brand-primary">Índica (relajante y corporal)</h3>
                       <ul className="space-y-2 text-gray-700">
                         <li>• Dolor crónico</li>
                         <li>• Insomnio</li>
@@ -238,8 +237,8 @@ export default function DiferenciasGeneticasCannabis() {
                     </div>
 
                     {/* Híbrida */}
-                    <div className="bg-green-50 p-6 rounded-lg">
-                      <h3 className="text-lg font-semibold mb-4 text-green-800">✔️ Híbrida (uso personalizado)</h3>
+                    <div className="bg-brand-secondary/10 p-6 rounded-lg">
+                      <h3 className="text-lg font-semibold mb-4 text-brand-primary">Híbrida (uso personalizado)</h3>
                       <ul className="space-y-2 text-gray-700">
                         <li>• Artritis</li>
                         <li>• Epilepsia</li>
@@ -254,7 +253,7 @@ export default function DiferenciasGeneticasCannabis() {
                 {/* Formas de aplicación */}
                 <div className="mb-8">
                   <h2 className="text-2xl font-bold mb-6 text-gray-900">
-                    💧 Formas de aplicación del cannabis medicinal
+                    Formas de aplicación del cannabis medicinal
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-6">
                     La elección de la genética va de la mano con la <strong>forma de administración</strong>, que puede
@@ -264,7 +263,7 @@ export default function DiferenciasGeneticasCannabis() {
                   <div className="overflow-x-auto">
                     <table className="w-full border-collapse border border-gray-300 text-sm">
                       <thead>
-                        <tr className="bg-green-100">
+                        <tr className="bg-brand-secondary/10">
                           <th className="border border-gray-300 p-3 text-left font-semibold">Vía de administración</th>
                           <th className="border border-gray-300 p-3 text-left font-semibold">Ejemplo</th>
                           <th className="border border-gray-300 p-3 text-left font-semibold">Inicio de acción</th>
@@ -305,9 +304,9 @@ export default function DiferenciasGeneticasCannabis() {
                     </table>
                   </div>
 
-                  <div className="mt-4 p-4 bg-yellow-50 rounded border-l-4 border-yellow-500">
+                  <div className="mt-4 p-4 bg-gray-100 rounded">
                     <p className="text-gray-700">
-                      ⚠️{" "}
+                      {" "}
                       <em>
                         Siempre consultá con un médico certificado antes de comenzar un tratamiento. En CanaDoctors te
                         acompañamos paso a paso.
@@ -317,8 +316,8 @@ export default function DiferenciasGeneticasCannabis() {
                 </div>
 
                 {/* Cómo elegir */}
-                <div className="bg-gradient-to-r from-green-50 to-blue-50 p-8 rounded-lg mb-8">
-                  <h2 className="text-2xl font-bold mb-4 text-gray-900">🧭 ¿Cómo elegir la variedad adecuada?</h2>
+                <div className="bg-brand-secondary/10 p-8 rounded-lg mb-8">
+                  <h2 className="text-2xl font-bold mb-4 text-gray-900">¿Cómo elegir la variedad adecuada?</h2>
                   <p className="text-gray-700 leading-relaxed mb-6">
                     En <strong>CanaDoctors</strong>, nuestros médicos evaluarán tu caso clínico de forma personalizada y
                     te ayudarán a seleccionar la variedad y forma de uso ideal para vos, considerando tus síntomas,
@@ -326,7 +325,7 @@ export default function DiferenciasGeneticasCannabis() {
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4">
-                    <Button asChild size="lg" className="bg-green-600 hover:bg-green-700">
+                    <Button asChild size="lg" className="bg-brand-primary hover:bg-brand-primary/90">
                       <Link href="https://form.canadoctors.com/">Solicitá tu evaluación médica ahora</Link>
                     </Button>
                     <Button asChild variant="outline" size="lg">
@@ -339,7 +338,7 @@ export default function DiferenciasGeneticasCannabis() {
 
                 {/* Fuentes */}
                 <div className="bg-gray-50 p-6 rounded-lg mb-8">
-                  <h2 className="text-xl font-semibold mb-4 text-gray-800">📚 Fuentes consultadas:</h2>
+                  <h2 className="text-xl font-semibold mb-4 text-gray-800">Fuentes consultadas:</h2>
                   <ul className="space-y-2 text-sm text-gray-600">
                     <li>
                       • Russo, E. (2007).{" "}
@@ -355,8 +354,8 @@ export default function DiferenciasGeneticasCannabis() {
                 </div>
 
                 {/* Call to action final */}
-                <div className="bg-gradient-to-r from-green-600 to-green-700 text-white p-8 rounded-lg text-center">
-                  <h3 className="text-2xl font-bold mb-4">📲 Empezá tu tratamiento personalizado hoy</h3>
+                <div className="bg-brand-primary text-white p-8 rounded-lg text-center">
+                  <h3 className="text-2xl font-bold mb-4">Empezá tu tratamiento personalizado hoy</h3>
                   <p className="text-lg mb-6 opacity-90">
                     Nuestros médicos certificados te ayudarán a elegir la genética ideal para tu condición.
                   </p>
@@ -368,7 +367,7 @@ export default function DiferenciasGeneticasCannabis() {
                       asChild
                       size="lg"
                       variant="outline"
-                      className="bg-transparent border-white text-white hover:bg-white hover:text-green-700"
+                      className="bg-transparent border-white text-white hover:bg-white hover:text-brand-primary"
                     >
                       <Link href="https://wa.me/17876062892?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20las%20diferencias%20entre%20las%20gen%C3%A9ticas%20de%20cannabis%20medicinal">
                         Hablar con un especialista
@@ -376,8 +375,8 @@ export default function DiferenciasGeneticasCannabis() {
                     </Button>
                   </div>
                 </div>
-              </CardContent>
-            </Card>
+              </div>
+            </article>
 
             <Button variant="outline" size="lg" asChild className="mt-8 bg-transparent">
               <Link href="/blog/es" className="flex items-center gap-2">
@@ -405,6 +404,7 @@ export default function DiferenciasGeneticasCannabis() {
           </aside>
         </div>
       </div>
+      <Footer />
     </>
   )
 }
