@@ -369,7 +369,7 @@ export default function Dispensarios() {
           </button>
           <p className="mt-4 text-sm leading-relaxed text-brand-neutral/70">
             Creamos tu usuario de prueba y te enviamos un email para elegir la contraseña. También podemos escribirte para saber qué te pareció. Aplican los{" "}
-            <a href="/terms" target="_blank" className="underline">términos</a>.
+            <a href="/terms" target="_blank" className="underline">términos</a> y la <a href="/privacidad" target="_blank" className="underline">política de privacidad</a>.
           </p>
         </form>
       </dialog>

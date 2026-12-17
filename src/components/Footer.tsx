@@ -67,6 +67,7 @@ export const Footer = ({ lang = "es" }: { lang?: "es" | "en" } = {}) => {
             <ul className="space-y-3">
               {[
                 { label: en ? "Terms (Spanish)" : "Términos y condiciones", href: "/terms" },
+                { label: en ? "Privacy (Spanish)" : "Política de privacidad", href: "/privacidad" },
               ].map((link) => (
                 <li key={link.label}>
                   <Link href={link.href} className="text-white/85 hover:text-white hover:underline">
